@@ -1,5 +1,41 @@
 [
  {
+  "id": "26e770f2db5172ff",
+  "stream": "wider",
+  "url": "https://island.lk/city-of-colombo-in-brazil/",
+  "source": "island.lk",
+  "title_de": "City of Colombo in Brazil – The Island",
+  "snippet_de": "Brazil were crowned the champions of this historic event whilst Russian Federation secured the Silver medal. The Colombian team became the Bronze ...",
+  "published": "2026-11-29T00:04:17+00:00",
+  "first_seen": "2026-11-29T01:26:04+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "652f056cdaaffd70",
+  "stream": "wider",
+  "url": "https://www.gizmodo.com.br/hackers-invadem-uma-das-principais-redes-militares-dos-estados-unidos-e-colocam-informacoes-estrategicas-em-risco-76926",
+  "source": "gizmodo.com.br",
+  "title_de": "Hackers invadem uma das principais redes militares dos Estados Unidos e colocam ...",
+  "snippet_de": "Hackers invadem uma das principais redes militares dos Estados Unidos e colocam informações estratégicas em risco ... inteligência artificial ...",
+  "published": "2026-11-28T21:07:12+00:00",
+  "first_seen": "2026-11-29T01:26:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "cf551eda4bb39d93",
   "stream": "core",
   "url": "https://www.energate-messenger.com/news/269227/zvei-classifies-kritis-provisions",
@@ -1470,7 +1506,8 @@
   "published": "2026-11-28T17:04:23+00:00",
   "first_seen": "2026-11-28T23:53:41+00:00",
   "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)",
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
   ],
   "headline_en": null,
   "summary_en": null,
