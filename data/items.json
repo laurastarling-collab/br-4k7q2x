@@ -1,5 +1,167 @@
 [
  {
+  "id": "b661e0090ec07982",
+  "stream": "core",
+  "url": "https://background.tagesspiegel.de/agrar-und-ernaehrung/briefing/bundestag-macht-gelder-fuer-die-einlagerung-von-fertig-verzehrbaren-lebensmitteln-frei",
+  "source": "background.tagesspiegel.de",
+  "title_de": "Bundestag macht Gelder für die Einlagerung von fertig verzehrbaren Lebensmitteln frei",
+  "snippet_de": "... Versorgung der Bevölkerung mit Lebensmitteln auch in einer Krise funktioniert. ... Verteidigung Auf LinkedIn teilen Smart City Auf LinkedIn ...",
+  "published": "2026-12-01T00:01:38+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9273714cd8b1d934",
+  "stream": "core",
+  "url": "https://www.austria.com/artikel/gaming-erhaelt-5-sterne-als-krisensichere-gemeinde/10041379",
+  "source": "austria.com",
+  "title_de": "Krisensichere Gemeinde: Gaming erhält 5 Sterne in Tulln | austria.com",
+  "snippet_de": "Er legt Maßnahmen fest, mit denen im Krisenfall die lebenswichtige Infrastruktur und die Versorgung der Bevölkerung bestmöglich gesichert bleiben.",
+  "published": "2026-11-30T17:52:42+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "875a9740bc363b2c",
+  "stream": "core",
+  "url": "https://www.auepost.de/stadtgespraech/neustadt-165-stunden-ohne-strom-rettungsorganisationen-ueben-den-grossen-blackout-111619/",
+  "source": "auepost.de",
+  "title_de": "Neustadt 16,5 Stunden ohne Strom: Rettungsorganisationen üben den großen Blackout",
+  "snippet_de": "Geschlossene Supermärkte und ausgefallene Tankstellen erschwerten die Versorgung der Bevölkerung zusätzlich. Feuerwehr während der Übung | Foto: THW ...",
+  "published": "2026-11-30T14:29:18+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "764261b85744c71f",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/tong-bi-thu-chu-tich-nuoc-to-lam-an-giang-phai-coi-quy-hoach-la-nhiem-vu-quan-trong-hang-dau",
+  "source": "vietnam.vn",
+  "title_de": "Generalsekretär und Präsident To Lam: An Giang muss der Planung höchste Priorität einräumen.",
+  "snippet_de": "Der Generalsekretär und der Präsident betonten die Wichtigkeit der Versorgung der Bevölkerung ... Verteidigung, Sicherheit und Souveränität. Die ...",
+  "published": "2026-11-30T10:14:21+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d0b214025209a156",
+  "stream": "wider",
+  "url": "https://cptnacional.org.br/2026/11/30/intercambio-quilombola-vale-guapore/",
+  "source": "cptnacional.org.br",
+  "title_de": "Intercâmbio Quilombola fortalece identidade e organização comunitária no Vale do Guaporé (RO)",
+  "snippet_de": "... segurança alimentar e a resistência dos povos e comunidades tradicionais. ... segurança alimentar e a resistência no território. Foto: Rafaela ...",
+  "published": "2026-11-30T22:05:03+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "b8df06943dcb347c",
+  "stream": "wider",
+  "url": "https://www.extraguarapuava.com.br/politica/guarapuava-lanca-plano-de-combate-a-fome-com-acoes-previstas-ate-2029/",
+  "source": "extraguarapuava.com.br",
+  "title_de": "Guarapuava lança plano de combate à fome com ações previstas até 2029",
+  "snippet_de": "Guarapuava lançou, na sexta-feira (27), o Plano Municipal de Segurança Alimentar e Nutricional 2026–2029, que estabelece diretrizes para ampliar o ...",
+  "published": "2026-11-30T21:01:39+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1da765c29ac72c39",
+  "stream": "wider",
+  "url": "https://agoralitoral.com.br/2026/11/30/ciclone-extratropical-no-atlantico-impulsiona-ar-frio-tardio-para-o-brasil/",
+  "source": "agoralitoral.com.br",
+  "title_de": "Ciclone extratropical no Atlântico impulsiona ar frio tardio para o Brasil - Agora Litoral",
+  "snippet_de": "... mudança climática. Previsão para os próximos dias. A transição climática começa a ser sentida nos primeiros dias úteis da semana, com a chegada ...",
+  "published": "2026-12-01T00:24:05+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1837d3513f1b15da",
+  "stream": "wider",
+  "url": "https://www.folhape.com.br/noticia/amp/527084/anthropic-adia-em-seis-semanas-o-treinamento-de-sua-proxima-ia/",
+  "source": "folhape.com.br",
+  "title_de": "Anthropic adia em seis semanas o treinamento de sua próxima IA avançada - Folha PE",
+  "snippet_de": "A Anthropic atrasou deliberadamente o ritmo de desenvolvimento de seu novo modelo de inteligência artificial para testar por mais tempo sua segurança ...",
+  "published": "2026-11-30T23:07:43+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9780242da54f2221",
+  "stream": "wider",
+  "url": "https://olhardigital.com.br/2026/11/30/inteligencia-artificial/ia-pode-fazer-humanos-viverem-mais-de-mil-anos-defende-pesquisador/",
+  "source": "olhardigital.com.br",
+  "title_de": "IA pode fazer humanos viverem mais de mil anos, defende pesquisador - Olhar Digital",
+  "snippet_de": "... Inteligência artificial. Tudo sobre Inteligência Artificial. ver mais. E ... risco de morte associado à idade;; Para ilustrar essa possibilidade ...",
+  "published": "2026-11-30T22:50:06+00:00",
+  "first_seen": "2026-12-01T02:02:21+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "249935f0ca11d76a",
   "stream": "core",
   "url": "https://news.am/ru/news/1078158",
