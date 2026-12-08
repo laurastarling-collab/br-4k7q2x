@@ -1,5 +1,221 @@
 [
  {
+  "id": "f14193500ec48107",
+  "stream": "core",
+  "url": "https://www.mittelbayerische.de/lokales/landkreis-cham/die-leitungsbauer-der-feuerwehr-22586054",
+  "source": "mittelbayerische.de",
+  "title_de": "Die Leitungsbauer der Feuerwehr - Mittelbayerische Zeitung",
+  "snippet_de": "Am 5. Oktober 2015 konnte der neue Schlauchwagen SW-KatS beim Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK) in Bonn in Empfang nehmen.",
+  "published": "2026-12-08T00:23:41+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "746630c24da82c1f",
+  "stream": "wider",
+  "url": "https://www.bnamericas.com/en/news/brazil-seeks-partnerships-with-the-european-union-to-advance-the-industrialization-of-rare-earths",
+  "source": "bnamericas.com",
+  "title_de": "Brazil seeks partnerships with the European Union to advance the industrialization of rare earths",
+  "snippet_de": "Brazil has aroused ... Pemex strengthens its climate change management and improves its international rating in the Carbon Disclosure Project ...",
+  "published": "2026-12-07T23:49:33+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "83e8472b6b643474",
+  "stream": "wider",
+  "url": "https://localmt.com.br/politica-nacional/nova-lei-libera-r-9249-milhoes-para-abastecimento-e-seguranca-alimentar/",
+  "source": "localmt.com.br",
+  "title_de": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar - LOCAL MT",
+  "snippet_de": "Nova lei libera R$ 924,9 milhões para abastecimento e segurança alimentar · Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA.",
+  "published": "2026-12-07T20:36:24+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5fa63a0a23c094c6",
+  "stream": "wider",
+  "url": "https://www1.folha.uol.com.br/opiniao/2026/12/a-corrida-pela-seguranca-digital.shtml",
+  "source": "www1.folha.uol.com.br",
+  "title_de": "A corrida pela segurança digital - 07/12/2026 - Opinião - Folha - UOL",
+  "snippet_de": "... inteligência artificial e aos futuros computadores quânticos. A diretriz foi endossada por Amazon, Apple, Google, Microsoft, OpenAI, Oracle ...",
+  "published": "2026-12-08T01:07:00+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "11b39032e0b2864e",
+  "stream": "wider",
+  "url": "https://www.gov.br/iti/pt-br/assuntos/noticias/indice-de-noticias/iti-desenvolve-inteligencia-artificial-para-reforcar-o-combate-a-fraudes-na-certificacao-digital",
+  "source": "gov.br",
+  "title_de": "ITI desenvolve inteligência artificial para reforçar o combate a fraudes na certificação digital",
+  "snippet_de": "“Esse projeto representa um investimento em inovação, segurança e soberania tecnológica. Ao combinar inteligência artificial, análise biométrica e ...",
+  "published": "2026-12-07T23:43:53+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0f94aee7212e7106",
+  "stream": "wider",
+  "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nsa-avalia-restringir-pesquisas-de-ia-sobre-criptografia-nos-eua/",
+  "source": "cnnbrasil.com.br",
+  "title_de": "NSA avalia restringir pesquisas de IA sobre criptografia nos EUA - CNN Brasil",
+  "snippet_de": "\"Nacionalizar as pesquisas sobre criptografia com inteligência artificial não protegerá a segurança nacional\", disse Soghoian. \"Não há como manter ...",
+  "published": "2026-12-07T23:29:37+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "453daf8cbf9c1b07",
+  "stream": "wider",
+  "url": "https://mundogeo.com/2026/12/07/forum-sobre-drones-e-geointeligencia-na-seguranca-e-defesa-acontece-na-droneshow-e-mundogeo-connect-2027/",
+  "source": "mundogeo.com",
+  "title_de": "Fórum sobre Drones e Geointeligência na Segurança e Defesa acontece na DroneShow e ...",
+  "snippet_de": "Fórum sobre Drones e Geointeligência na Segurança e Defesa acontece na DroneShow e MundoGEO Connect 2027 ... Inteligência Artificial para ampliar a ...",
+  "published": "2026-12-07T22:41:18+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "099af64034b01298",
+  "stream": "wider",
+  "url": "https://rbtv.com.br/noticia/39670/inteligencia-artificial-reforca-combate-ao-crime-em-ms-com-instalacao-de-470-cameras",
+  "source": "rbtv.com.br",
+  "title_de": "Inteligência artificial reforça combate ao crime em MS com instalação de 470 câmeras",
+  "snippet_de": "Segundo o secretário-executivo de Segurança Pública da Sejusp, Wagner Ferreira da Silva, a tecnologia funciona como ferramenta de apoio, sem ...",
+  "published": "2026-12-07T21:14:48+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7801e514f9a09d79",
+  "stream": "wider",
+  "url": "https://www.apm.org.br/antonio-jose-goncalves-alerta-para-os-riscos-e-as-limitacoes-da-inteligencia-artificial-na-saude/",
+  "source": "apm.org.br",
+  "title_de": "Antonio José Gonçalves alerta para os riscos e as limitações da inteligência artificial na saúde - APM",
+  "snippet_de": "Durante a entrevista foi destacada a importância do uso responsável da inteligência artificial na medicina, com foco na segurança dos pacientes e ...",
+  "published": "2026-12-07T19:22:39+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0778af77fd2c020c",
+  "stream": "wider",
+  "url": "https://itforum.com.br/noticias/fbi-alerta-ataques-ciberneticos-agentes/?amp",
+  "source": "itforum.com.br",
+  "title_de": "FBI alerta para ataques cibernéticos com agentes de IA contra governos e infraestrutura crítica",
+  "snippet_de": "... inteligência artificial (IA) em ataques cibernéticos contra órgãos ... inteligência artificialSegurança da Informação. 16 minutos ago. Related ...",
+  "published": "2026-12-07T18:20:38+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "34fedfca2248724f",
+  "stream": "wider",
+  "url": "https://www.ocafezinho.com/2026-12-07/chefe-da-cia-indica-que-amante-do-ceo-da-nvidia-repassou-dados-a-china/",
+  "source": "ocafezinho.com",
+  "title_de": "Chefe da CIA indica que amante do CEO da Nvidia repassou dados à China - O Cafezinho",
+  "snippet_de": "Para dimensionar a aposta, o diretor comparou a disputa ao desenvolvimento de armas nucleares e disse que manter a superioridade tecnológica é ...",
+  "published": "2026-12-07T23:40:45+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d10661a8a3621e7d",
+  "stream": "wider",
+  "url": "https://www.tribunadoagreste.com.br/geral/2026/12/07/1039292-chanceler-do-ira-declara-fim-da-fatwa-sobre-armas-nucleares",
+  "source": "tribunadoagreste.com.br",
+  "title_de": "Chanceler do Irã declara fim da fatwa sobre armas nucleares - Tribuna do Agreste",
+  "snippet_de": "Abbas Araghchi diz que não há mais proibição religiosa contra o desenvolvimento de armas nucleares. Por Por Sputnik Brasil Publicado em 07/12/2026 ...",
+  "published": "2026-12-07T23:22:22+00:00",
+  "first_seen": "2026-12-08T01:30:16+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "c2fd5870c100d1c4",
   "stream": "core",
   "url": "https://edutiek.lexmea.de/en/gesetz/bsi-kritisv/11",
