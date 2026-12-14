@@ -1,5 +1,167 @@
 [
  {
+  "id": "3ef71a3f3552647e",
+  "stream": "wider",
+  "url": "https://www.chinadaily.com.cn/a/202612/14/WS6b1f3f2de4b03ebf851a1fa6.html",
+  "source": "chinadaily.com.cn",
+  "title_de": "Food security is also about access to a healthy diet - Chinadaily.com.cn",
+  "snippet_de": "Yet China also imported 112 million tons of soybean last year, about three-fourths of it from Brazil. China has strengthened its food security through ...",
+  "published": "2026-12-14T01:11:17+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "\"Brazil\" and \"food security”"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "71b67bd9e824142a",
+  "stream": "wider",
+  "url": "https://bahiaeconomica.com.br/economia-e-politica/jose-maciel---o-agro-de-pequena-e-grande-escala-no-brasil-214014",
+  "source": "bahiaeconomica.com.br",
+  "title_de": "JOSÉ MACIEL - O AGRO DE PEQUENA E GRANDE ESCALA NO BRASIL",
+  "snippet_de": "... segurança alimentar de mais de 180 mercados externos; embora o país seja uma potência agrícola global, temido pelos concorrentes, que só ...",
+  "published": "2026-12-14T00:06:27+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a39f790e0a0135ab",
+  "stream": "wider",
+  "url": "https://grafittinews.com.br/google-amplia-coleta-de-dados-pessoais-e-transforma-ate-fotos-audios-e-videos-em-historico-dos-usuarios/",
+  "source": "grafittinews.com.br",
+  "title_de": "Google amplia coleta de dados pessoais e transforma até fotos, áudios e vídeos em ...",
+  "snippet_de": "... inteligência artificial e mecanismos de segurança. Ou seja, aquilo que o usuário fornece para realizar uma pesquisa pode se transformar em ...",
+  "published": "2026-12-14T01:06:56+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8ee482c284583a1f",
+  "stream": "wider",
+  "url": "https://www.tribunadosertao.com.br/variedades/2026/12/13/1043848-ciberataque-entra-nas-buscas-em-alta-veja-cinco-cuidados-para-proteger-suas-contas",
+  "source": "tribunadosertao.com.br",
+  "title_de": "Ciberataque entra nas buscas em alta; veja cinco cuidados para proteger suas contas",
+  "snippet_de": "... segurança para internet. TRANSPARÊNCIA — Esta matéria foi produzida com o auxílio de inteligência artificial, a partir das fontes indicadas no texto.",
+  "published": "2026-12-14T00:13:39+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f2e50cb95b90662c",
+  "stream": "wider",
+  "url": "https://bitnoticias.com.br/tecnologia/bitcoin-proposta-duas-defesas-criptograficas/",
+  "source": "bitnoticias.com.br",
+  "title_de": "'Criador do Bitcoin' escolhe duas tecnologias para resolver problema da criptografia do BTC",
+  "snippet_de": "... segurança contra avanços na criptoanálise convencional, incluindo descobertas matemáticas auxiliadas por inteligência artificial. Segundo o ...",
+  "published": "2026-12-13T23:07:30+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6eae5ab7df3cb72b",
+  "stream": "wider",
+  "url": "https://www.paranaurgente.com.br/noticia/dario-amodei-critica-lideres-de-tecnologia-por-ignorarem-riscos-da-inteligencia-artificial",
+  "source": "paranaurgente.com.br",
+  "title_de": "Dario Amodei critica líderes de tecnologia por ignorarem riscos da inteligência artificial",
+  "snippet_de": "Lojas Marisa usa inteligência artificial para organizar escala 5x2 Inteligência Artificial ... segurança, e a empresa adiou o treinamento de seu próximo ...",
+  "published": "2026-12-13T22:28:08+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "901c88b63825aa24",
+  "stream": "wider",
+  "url": "https://olhardigital.com.br/2026/12/13/inteligencia-artificial/tetris-pode-dificultar-ciberataques-feitos-com-ia/",
+  "source": "olhardigital.com.br",
+  "title_de": "Tetris pode dificultar ciberataques feitos com IA - Olhar Digital",
+  "snippet_de": "... Segurança e Privacidade Tira-dúvidas · Lounge Dell Ofertas. Clube Olhar Digital Assine · Inteligência Artificial. Tetris pode dificultar ciberataques ...",
+  "published": "2026-12-13T19:38:18+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7f45fb82bb736c23",
+  "stream": "wider",
+  "url": "https://agoralitoral.com.br/2026/12/13/microsoft-alerta-havera-grande-ataque-de-ia-em-60-dias/",
+  "source": "agoralitoral.com.br",
+  "title_de": "Microsoft prevê mega-ataque cibernético com inteligência artificial em dois meses",
+  "snippet_de": "... risco de enchentes • Segunda-feira de alerta vermelho terá chuva ... Diante desse panorama de vulnerabilidade, o presidente Donald Trump ordenou o uso ...",
+  "published": "2026-12-13T23:09:21+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e1c528eec53eb8a5",
+  "stream": "wider",
+  "url": "https://www.dgabc.com.br/Noticia/4374113/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido",
+  "source": "dgabc.com.br",
+  "title_de": "Trump não descarta novos ataques ao Irã e afirma que país está enfraquecido - dgabc",
+  "snippet_de": "Trump voltou a defender que Teerã não tenha acesso a armas nucleares. O republicano também manifestou insatisfação com os ataques dos rebeldes ...",
+  "published": "2026-12-14T01:14:45+00:00",
+  "first_seen": "2026-12-14T01:57:04+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "598f75d8d7b0c066",
   "stream": "core",
   "url": "https://oplan.de/tag/osdorf/",
@@ -17981,168 +18143,6 @@
   "snippet_de": "Os Estados Unidos, a China e a Rússia desenvolvem sistemas antissatélite. O Tratado do Espaço Sideral de 1967 proíbe armas nucleares e de destruição ...",
   "published": "2026-12-07T13:06:09+00:00",
   "first_seen": "2026-12-08T00:06:08+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0e2f7f33c6733fbc",
-  "stream": "wider",
-  "url": "https://www.youtube.com/watch?v=0Frd56CeINc",
-  "source": "youtube.com",
-  "title_de": "I am equally scared (because climate change) and happy for it not being FREEZING #lorax #letitgrow",
-  "snippet_de": "I am equally scared (because climate change) ... Comments. 32. Meanwhile it's way colder than it was supposed to at this time of the year here in Brazil ...",
-  "published": "2026-12-06T23:51:34+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4178cec96d77ee58",
-  "stream": "wider",
-  "url": "https://ama-al.com.br/mec-e-fnde-abrem-inscricoes-para-curso-de-capacitacao-para-merendeiras/",
-  "source": "ama-al.com.br",
-  "title_de": "MEC e FNDE abrem inscrições para curso de capacitação para merendeiras - AMA-AL",
-  "snippet_de": "... segurança alimentar e sustentabilidade. : O Ministério da Educação (MEC), em parceria com o Fundo Nacional de Desenvolvimento da Educação (FNDE) ...",
-  "published": "2026-12-07T00:17:46+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "74c4f02ebff83747",
-  "stream": "wider",
-  "url": "https://fatopaulista.com.br/governo-discute-acoes-contra-queimadas-no-para/",
-  "source": "fatopaulista.com.br",
-  "title_de": "Governo Federal e estadual alinham estratégias de combate às queimadas no Pará - Fato Paulista",
-  "snippet_de": "... Segurança Alimentar e Nutricional (SESAN). Avanço dos focos de incêndio exige resposta integrada na região. O estado do Pará registrou um total de ...",
-  "published": "2026-12-06T22:13:54+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8297a2e46de58fdf",
-  "stream": "wider",
-  "url": "https://agoralitoral.com.br/2026/12/06/temporal-deixa-estragos-e-feridos-em-autodromo-no-interior-gaucho/",
-  "source": "agoralitoral.com.br",
-  "title_de": "Temporal destrói autódromo gaúcho e cancela final da Fórmula Truck - Agora Litoral",
-  "snippet_de": "A brusca mudança climática foi precedida por uma manhã de forte calor na cidade, com a estação meteorológica de Linha João Alves registrando ...",
-  "published": "2026-12-06T23:12:09+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "580df1064106251d",
-  "stream": "wider",
-  "url": "https://canalmynews.com.br/tecnologia-2/avanco-da-ia-acelera-corrida-por-nova-criptografia-e-mobiliza-gigantes-de-tecnologia/",
-  "source": "canalmynews.com.br",
-  "title_de": "Avanço da IA acelera corrida por nova criptografia e mobiliza gigantes de tecnologia",
-  "snippet_de": "... segurança o mais rápido possível. OpenAI ... inteligência artificial (IA) representam uma ameaça significativa à segurança digital atual.",
-  "published": "2026-12-07T01:02:22+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8c88da5923907cf8",
-  "stream": "wider",
-  "url": "https://diario.dopovo.com.br/2026/12/06/nsa-avalia-restringir-pesquisas-de-ia-sobre-criptografia/",
-  "source": "diario.dopovo.com.br",
-  "title_de": "NSA avalia restringir pesquisas de IA sobre criptografia - Jornal Diário do Povo",
-  "snippet_de": "... inteligência artificial sobre criptografia, informou a Reuters. Entre as opções estão exigir habilitações de segurança emitidas pelo governo para ...",
-  "published": "2026-12-06T23:42:37+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ebec5bf3ab73710",
-  "stream": "wider",
-  "url": "https://www.cybersecbrazil.com.br/post/ex-diretor-de-ciberseguran%C3%A7a-da-nsa-descarta-quebra-do-rsa-e-defende-migra%C3%A7%C3%A3o-para-criptografia-p%C3%B3s",
-  "source": "cybersecbrazil.com.br",
-  "title_de": "Ex-diretor de cibersegurança da NSA descarta quebra do RSA e defende migração para ...",
-  "snippet_de": "O comunicado mencionou descobertas recentes de empresas de inteligência artificial relacionadas à segurança de sistemas criptográficos atuais, sem ...",
-  "published": "2026-12-06T23:30:54+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9eb1efb4fd473931",
-  "stream": "wider",
-  "url": "https://ndmais.com.br/mundo/diretor-da-cia-confirma-ligacao-de-amante-de-ceo-da-nvidia-com-inteligencia-da-china/",
-  "source": "ndmais.com.br",
-  "title_de": "Diretor da CIA confirma ligação de amante de CEO da Nvidia com inteligência da China",
-  "snippet_de": "Inteligência Artificial · Nvidia · Segurança · Singapura · Tecnologia. Inscreva-se na Newsletter. Receba no seu email as principais notícias da sua ...",
-  "published": "2026-12-06T21:47:51+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0f8b7f0eb0bf0da1",
-  "stream": "wider",
-  "url": "https://www.tribunadoagreste.com.br/geral/2026/12/06/1038486-macron-e-burnham-sob-alerta-de-catastrofe-nuclear-afirma-analista",
-  "source": "tribunadoagreste.com.br",
-  "title_de": "Macron e Burnham sob alerta de catástrofe nuclear, afirma analista - Tribuna do Agreste",
-  "snippet_de": "Arkov advertiu que qualquer uso de armas nucleares pela OTAN desencadearia uma resposta russa massiva, não havendo vencedores em tal conflito. Ele ...",
-  "published": "2026-12-07T00:28:13+00:00",
-  "first_seen": "2026-12-07T01:30:36+00:00",
   "alerts": [
    "Brazil and Armas Nucleares (Portuguese)"
   ],
