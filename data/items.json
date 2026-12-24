@@ -1,5 +1,41 @@
 [
  {
+  "id": "fd6b696952a87fa7",
+  "stream": "wider",
+  "url": "https://www.diariodepernambuco.com.br/amp/brasil/2026/12/11732363-congresso-cria-comissao-permanente-sobre-inteligencia-artificial-e-protecao-de-dados.html",
+  "source": "diariodepernambuco.com.br",
+  "title_de": "Congresso cria comissão permanente sobre inteligência artificial e proteção de dados",
+  "snippet_de": "... Inteligência Artificial e Segurança Cibernética (CMCIBER). A ideia é ... Da privacidade dos cidadãos à utilização de sistemas automatizados de tomada de ...",
+  "published": "2026-12-23T23:21:25+00:00",
+  "first_seen": "2026-12-24T01:16:05+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c6c37d88586e2f8b",
+  "stream": "wider",
+  "url": "https://olhardigital.com.br/2026/12/23/inteligencia-artificial/sam-altman-propoe-agencia-federal-para-fiscalizar-riscos-da-inteligencia-artificial/",
+  "source": "olhardigital.com.br",
+  "title_de": "Sam Altman propõe agência federal para fiscalizar riscos da inteligência artificial",
+  "snippet_de": "Sam Altman propõe uma agência federal nos EUA para fiscalizar os riscos da inteligência artificial e estabelecer limites de segurança.",
+  "published": "2026-12-23T23:03:18+00:00",
+  "first_seen": "2026-12-24T01:16:05+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "b3f91f870381cb06",
   "stream": "core",
   "url": "https://dosyahaber.com/post/explosion-in-serbien-merz-haelt-russland-verbindung-fuer-moeglich-17537384619662",
@@ -19005,78 +19041,6 @@
   "first_seen": "2026-12-17T01:11:41+00:00",
   "alerts": [
    "Health supply-assurance act"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5e1f265f5b3f8c79",
-  "stream": "wider",
-  "url": "https://www.hindustantimes.com/world-news/canada-brazil-mexico-to-deepen-trade-ties-after-g20-talks-101797410634394.html",
-  "source": "hindustantimes.com",
-  "title_de": "Canada, Brazil, Mexico to deepen trade ties after G20 talks | World News - Hindustan Times",
-  "snippet_de": "Canada, Brazil, Mexico to deepen trade ties after G20 talks. The leaders also pledged to strengthen supply chains and collaborate on food security, ...",
-  "published": "2026-12-16T09:04:09+00:00",
-  "first_seen": "2026-12-17T01:11:41+00:00",
-  "alerts": [
-   "\"Brazil\" and \"food security”"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6cc50f4202b4e9c1",
-  "stream": "wider",
-  "url": "https://www.congressoemfoco.com.br/noticia/132550/aguinaldo-ribeiro-apresenta-parecer-ao-marco-legal-da-ia-veja-integra",
-  "source": "congressoemfoco.com.br",
-  "title_de": "Aguinaldo Ribeiro apresenta parecer ao Marco Legal da IA; veja íntegra",
-  "snippet_de": "Proposta estabelece direitos para usuários da tecnologia e obrigações para desenvolvedores de sistemas de alto risco ... inteligência artificial (IA) no ...",
-  "published": "2026-12-16T23:27:02+00:00",
-  "first_seen": "2026-12-17T01:11:41+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "baff2e11b54b479d",
-  "stream": "wider",
-  "url": "https://olhardigital.com.br/2026/12/16/inteligencia-artificial/quatro-estados-dos-eua-processam-gigantes-da-ia-e-pedem-supervisao-independente/",
-  "source": "olhardigital.com.br",
-  "title_de": "Quatro estados dos EUA processam gigantes da IA e pedem supervisão independente",
-  "snippet_de": "... risco até que sua segurança seja verificada por entidades independentes ... inteligência artificial (IA) do mundo. O grupo quer impedir que ...",
-  "published": "2026-12-16T21:04:13+00:00",
-  "first_seen": "2026-12-17T01:11:41+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "69b8b485c3b98d4e",
-  "stream": "wider",
-  "url": "https://tiinside.com.br/16/12/2026/o-risco-silencioso-da-ia-na-saude-o-que-acontece-quando-a-tecnologia-muda-no-meio-da-operacao/",
-  "source": "tiinside.com.br",
-  "title_de": "O risco silencioso da IA na saúde: o que acontece quando a tecnologia muda no meio da operação",
-  "snippet_de": "O risco silencioso da IA na saúde: o que acontece quando a tecnologia ... Quando um fornecedor de inteligência artificial atualiza ou tira de ...",
-  "published": "2026-12-16T20:51:55+00:00",
-  "first_seen": "2026-12-17T01:11:41+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
   ],
   "headline_en": null,
   "summary_en": null,
