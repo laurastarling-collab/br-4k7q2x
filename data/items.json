@@ -1,5 +1,1648 @@
 [
  {
+  "id": "a0f57dff6122db28",
+  "stream": "core",
+  "url": "https://geiger-rechtsanwalt.de/compliance/kritis-klauseln-dienstleister/",
+  "source": "geiger-rechtsanwalt.de",
+  "title_de": "KRITIS-Klauseln im Vertrag mit dem Dienstleister - RA Armin Geiger",
+  "snippet_de": "Wen verpflichtet das KRITIS-Dachgesetz? Das KRITIS-Dachgesetz (KRITISDachG) richtet sich an den Betreiber einer kritischen Anlage. Betreiber ist, wer ...",
+  "published": "2026-12-26T03:53:03+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "KRITIS umbrella act"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1c4e0f228d40ce1d",
+  "stream": "core",
+  "url": "https://www.bankingnews.gr/diethni/articles/919346/germania-ta-mystiko-schedio-1-400-selidon-gia-polemo-me-te-rosia-eos-to-2029-kataphygia-gia-to-1",
+  "source": "bankingnews.gr",
+  "title_de": "Γερμανία: Τα μυστικό σχέδιο 1.400 σελίδων για πόλεμο με τη Ρωσία έως το 2029",
+  "snippet_de": "Το επιχειρησιακό σχέδιο «OPLAN Deutschland», έκτασης περίπου 1.400 σελίδων, προβλέπει την κινητοποίηση όχι μόνο των ενόπλων δυνάμεων, αλλά και ...",
+  "published": "2026-12-26T22:04:16+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "63b83ca37f07a717",
+  "stream": "core",
+  "url": "https://www.echo24.cz/a/HAfJR/svet-zpravy-nemecko-se-chysta-do-valky-s-ruskem-ale-obcany-drzi-v-nevedomosti",
+  "source": "echo24.cz",
+  "title_de": "Německo se chystá do války s Ruskem, ale občany drží v nevědomosti, píše Welt - Echo24",
+  "snippet_de": "Bundeswehr již vypracoval více než tisícistránkový tajný dokument nazvaný Operationsplan Deutschland (OPLAN DEU), jehož první verze byla dokončena ...",
+  "published": "2026-12-26T20:28:03+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9dcf4f52b97fc3c4",
+  "stream": "core",
+  "url": "https://news.rambler.ru/svo/57671190-germaniya-skryvaet-bolshoy-sekret-800-tysyach-soldat-uzhe-gotovy-k-brosku-protiv-rossii/",
+  "source": "news.rambler.ru",
+  "title_de": "Германия скрывает большой секрет. 800 тысяч солдат уже готовы к броску против России",
+  "snippet_de": "В центре внимания журналистов оказался засекреченный \"Оперативный план Германия\" (OPLAN DEU) - базовый сценарий Бундесвера и союзников по НАТО.",
+  "published": "2026-12-26T19:23:45+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7ef7c31b24328190",
+  "stream": "core",
+  "url": "https://www.ngazete.com/prof-dr-i-hamit-hancinin-yeni-yazisi-almanya-savasa-avrupa-topyekun-savunmaya-mi-294174h.htm",
+  "source": "ngazete.com",
+  "title_de": "Prof.Dr.İ.Hamit Hancı'nın Yeni Yazısı: Almanya Savaşa, Avrupa Topyekûn Savunmaya mı ...",
+  "snippet_de": "Savaş artık yalnızca askerlerin meselesi değil: Almanya'nın OPLAN DEU (Operationsplan Deutschland) olarak adlandırılan savunma planı, ülkeyi NATO'nun ...",
+  "published": "2026-12-26T12:39:26+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e85ac74f2ef88e09",
+  "stream": "core",
+  "url": "https://www.ukr.net/news/details/world/121162373.html",
+  "source": "ukr.net",
+  "title_de": "Німеччина готується до можливої війни, але не розповідає громадянам про загрози, — Die Welt",
+  "snippet_de": "Німеччина має засекречений оперативний план оборони Operationsplan Deutschland (OPLAN DEU) обсягом понад тисячу сторінок. Його першу версію ...",
+  "published": "2026-12-26T00:35:50+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "acc99cae5b2c207a",
+  "stream": "core",
+  "url": "https://glavnoe.in.ua/en/news-en/germany-prepares-for-possible-war-but-keeps-citizens-in-the-dark-about-threats-die-welt",
+  "source": "glavnoe.in.ua",
+  "title_de": "Germany prepares for possible war but keeps citizens in the dark about threats — Die Welt",
+  "snippet_de": "Preparations for a large-scale military conflict. Germany has a classified operational defense plan, Operationsplan Deutschland (OPLAN DEU), spanning ...",
+  "published": "2026-12-25T18:38:59+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "433ca05b7348bff8",
+  "stream": "core",
+  "url": "https://glavnoe.in.ua/ru/novosti/hermanyya-hotovytsya-k-vozmozhnoj-vojne-no-ne-rasskazyvaet-hrazhdanam-ob-uhrozah-die-welt",
+  "source": "glavnoe.in.ua",
+  "title_de": "Германия готовится к возможной войне, но не рассказывает гражданам об угрозах, — Die Welt",
+  "snippet_de": "Германия имеет засекреченный оперативный план обороны Operationsplan Deutschland (OPLAN DEU) объемом более тысячи страниц. Его первую версию ...",
+  "published": "2026-12-25T18:38:58+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Operational plan Germany"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "18fd253e761339d7",
+  "stream": "core",
+  "url": "https://taz.de/-Nachrichten-im-Ukrainekrieg-/!6240953/",
+  "source": "taz.de",
+  "title_de": "+++ Nachrichten im Ukrainekrieg +++: Weihnachtswaffenruhe laut US-Militär weitgehend stabil - TAZ",
+  "snippet_de": "... Versorgung der Bevölkerung auf der Halbinsel etwa mit Lebensmitteln ... Bei der Verteidigung habe die ukrainische Armee 1.167 russische Soldaten tot ...",
+  "published": "2026-12-26T16:44:32+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c18519a0abba4e59",
+  "stream": "core",
+  "url": "https://www.fireworld.at/2026/12/26/polen-feuerwehr-erhaelt-man-sattelzug-mit-25-600-liter-wasser/",
+  "source": "fireworld.at",
+  "title_de": "Polen: Feuerwehr erhält MAN-Sattelzug mit 25.600 Liter Wasser - Fireworld.at",
+  "snippet_de": "Neben der Löschwasserversorgung bei Großbränden ist das Fahrzeug auch zur Versorgung der Bevölkerung mit Trinkwasser in Katastrophenfällen vorgesehen.",
+  "published": "2026-12-26T16:28:16+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0c4afbd66bfa98c2",
+  "stream": "core",
+  "url": "https://www.vietnam.vn/de/da-nang-nghiem-cam-viec-su-dung-cong-quy-bieu-tang-qua-tet-cho-lanh-dao-cac-cap",
+  "source": "vietnam.vn",
+  "title_de": "In Da Nang ist die Verwendung öffentlicher Gelder für Tet-Geschenke an Führungskräfte auf ...",
+  "snippet_de": "... Versorgung der Bevölkerung mit Medikamenten. Das könnte Sie ... Verteidigung und Sicherheit gestärkt werden. Das könnte Sie interessieren.",
+  "published": "2026-12-26T06:35:13+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Supply of the population"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "510891c44418dd5d",
+  "stream": "core",
+  "url": "https://www.netz-trends.de/nordsee-mittelgebirge-sturm-dezember-2026/",
+  "source": "netz-trends.de",
+  "title_de": "Nordsee und Mittelgebirge: DWD erwartet stürmischen Sonntag - NETZ-TRENDS.de",
+  "snippet_de": "Wer in einer betroffenen Gegend wohnt, kann lose Gegenstände auf Balkon oder Terrasse vor dem Wind sichern. Das Bundesamt für Bevölkerungsschutz und ...",
+  "published": "2026-12-26T03:12:17+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "7c61b6e06912ad97",
+  "stream": "core",
+  "url": "https://www.neuried.net/de/rathaus-service/lebenslagen-dienstleistungen.php?ll=5001293",
+  "source": "neuried.net",
+  "title_de": "Weitere Informationen – Lebenslagen - Gemeinde Neuried",
+  "snippet_de": "Im Katastrophenfall finden Sie auf dieser Seite die aktuellen Meldungen. Bundesamt für Bevölkerungsschutz und Katastrophenhilfe Das Internetportal des ...",
+  "published": "2026-12-25T11:41:31+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Bundesamt für Bevölkerungsschutz"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "74a792d1438ed798",
+  "stream": "wider",
+  "url": "https://www.reutersconnect.com/item/protest-against-brazils-president-jair-bolsonaros-administration-in-goiania/dGFnOnJldXRlcnMuY29tLDIwMjE6bmV3c21sX1JDMlEzTzlWWTIxUw?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjE6bmV3c21sX1JDMlAzTzlETDk2Uw&position=1",
+  "source": "reutersconnect.com",
+  "title_de": "Protest against Brazil's President Jair Bolsonaro's administration, in Goiania",
+  "snippet_de": "... Brazil's President Jair Bolsonaro's handling of the coronavirus disease (COVID-19) pandemic and to impeach him, in Goiania, Brazil, June 19, 2021.",
+  "published": "2026-12-26T06:47:45+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "“Brazil” and “biosecurity”",
+   "\"Brazil\" and \"pandemic\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "34a5f05abed388bd",
+  "stream": "wider",
+  "url": "https://www.reutersconnect.com/item/the-wider-image-in-southern-brazil-farmers-are-caught-in-debt-trap-as-super-el-nino-threatens-crops/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkVXTUEzTTFDMw?lastViewed=dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk9YTUE5MldXRw&position=2",
+  "source": "reutersconnect.com",
+  "title_de": "The Wider Image: In southern Brazil, farmers are caught in debt trap as super El Nino threatens crops",
+  "snippet_de": "... Brazil, August 11, 2026. A month after Brazil's ... pandemic. By the time the floods hit in late April 2024, the family ...",
+  "published": "2026-12-25T23:33:15+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "“Brazil” and “biosecurity”",
+   "\"Brazil\" and \"climate change\"",
+   "\"Brazil\" and \"pandemic\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cf6101e3234b254a",
+  "stream": "wider",
+  "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008910742",
+  "source": "news.sbs.co.kr",
+  "title_de": "Brazil's President Lula to Attend Davos Forum for First Time in 20 Years - SBS NEWS",
+  "snippet_de": "Brazil's President Lula to Attend Davos Forum for First Time in 20 Years ... climate change, will attend the World Economic Forum (WEF), known as ...",
+  "published": "2026-12-26T20:21:53+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "858cc3d7359f0e3c",
+  "stream": "wider",
+  "url": "https://www.letemps.ch/en/world/americas/extreme-heat-and-deadly-storms-el-nino-hits-south-america-hard",
+  "source": "letemps.ch",
+  "title_de": "Extreme heat and deadly storms: El Niño hits South America hard - Le Temps",
+  "snippet_de": "In Brazil, temperatures have approached 40 degrees. ... Brazil, as is climate change, according to Brazil's Civil Defence. The ...",
+  "published": "2026-12-26T17:17:26+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1947ab5d2208a78c",
+  "stream": "wider",
+  "url": "https://noticiasambientales.com/environment-en/megaron-txucarramae-criticizes-climate-leaders-and-calls-on-wealthy-countries-to-save-the-amazon-after-the-loss-of-615000-hectares-of-forest/",
+  "source": "noticiasambientales.com",
+  "title_de": "Megaron Txucarramãe criticizes climate leaders and calls on wealthy countries to save the ...",
+  "snippet_de": "... climate change and calling on the wealthiest nations to collaborate in ... Brazil's internal politics have a direct impact on the ability of ...",
+  "published": "2026-12-26T14:39:50+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "884df1287a4a2fc1",
+  "stream": "wider",
+  "url": "https://www.thecooldown.com/outdoors/man-protects-anaconda-boa-vista-brazil/",
+  "source": "thecooldown.com",
+  "title_de": "Man in Brazil drapes 8-foot anaconda over his neck, fearing neighbors would kill it",
+  "snippet_de": "CalMatters said utility-caused wildfires contribute to high electricity rates, and climate change is making those fires more destructive and expensive ...",
+  "published": "2026-12-26T14:12:54+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "bfb09c3d3b38a6dc",
+  "stream": "wider",
+  "url": "https://ground.news/article/christmas-heatwave-grips-brazil-sending-thousands-to-hospitals-as-sao-paulo-records-historic-high",
+  "source": "ground.news",
+  "title_de": "Christmas Heatwave Grips Brazil, Sending Thousands to Hospitals as São Paulo Records ...",
+  "snippet_de": "RIO DE JANEIRO, Dec 26 — Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool of...",
+  "published": "2026-12-26T12:55:37+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "babf673c12c5e475",
+  "stream": "wider",
+  "url": "https://www.zaobao.com.sg/en/news/world/christmas-weather-extremes-blizzards-hit-japan-and-us-israel-and-brazil-face-unusual-heat",
+  "source": "zaobao.com.sg",
+  "title_de": "Christmas weather extremes: Blizzards hit Japan and US as Israel and Brazil face unusual heat",
+  "snippet_de": "The meteorological service attributed the unusual conditions to climate change and El Niño. Brazil's major cities celebrated Christmas in the grip ...",
+  "published": "2026-12-26T12:47:56+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8272f37d8060fabb",
+  "stream": "wider",
+  "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+  "source": "npr.org",
+  "title_de": "How one family went from auto shop owners to environmental campaigners - NPR",
+  "snippet_de": "Data centers are booming in Brazil. ... They say it's a cheap and easy way to conserve water in the face of diminishing groundwater and climate change ...",
+  "published": "2026-12-26T11:33:05+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c683ce9fa97c6e2d",
+  "stream": "wider",
+  "url": "https://www.channelstv.com/2026/12/26/retirement-home-fire-kills-14-injures-8-in-brazil/",
+  "source": "channelstv.com",
+  "title_de": "Retirement Home Fire Kills 14, Injures 8 In Brazil - Channels TV",
+  "snippet_de": "Severe Storm Destroys Thousands Of Homes, Kills Three In Brazil› · Climate Change 'Has Disappeared' From Global Agenda, Says Lula›. It is unclear if ...",
+  "published": "2026-12-26T11:28:29+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "c6a9eec58801311d",
+  "stream": "wider",
+  "url": "https://pajhwok.com/2026/12/26/fire-at-elderly-care-home-kills-13-in-brazil/",
+  "source": "pajhwok.com",
+  "title_de": "Fire at elderly care home kills 13 in Brazil - Pajhwok Afghan News",
+  "snippet_de": "Climate Change, Data Journalism Stories, Education, Energy & Mining, Environment, Environmental Protection, Features and Investigative Reports ...",
+  "published": "2026-12-26T06:26:13+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9f4a70189f06e9ae",
+  "stream": "wider",
+  "url": "https://www.newagebd.net/post/opinion/283639/articlelist/36/todays-paper",
+  "source": "newagebd.net",
+  "title_de": "Sacred, profane and unmentioned - New Age",
+  "snippet_de": "... Climate Change Conference in Belem, Brazil on November 22. | Agence ... Brazil, were bound to be ungainly, weak, and messy. That is what you ...",
+  "published": "2026-12-26T04:33:48+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fe331c16ff57d754",
+  "stream": "wider",
+  "url": "https://noticiasambientales.com/environment-en/rio-de-janeiro-suffers-an-extreme-heat-wave-with-43-degrees-there-is-a-red-alert-affecting-106-million-people-in-15-states-of-brazil/",
+  "source": "noticiasambientales.com",
+  "title_de": "Rio de Janeiro suffers an extreme heat wave with 43 degrees; there is a red alert affecting ...",
+  "snippet_de": "... Brazil. This meteorological contrast shows how climate change can manifest in opposite ways in the same country, complicating mitigation and ...",
+  "published": "2026-12-25T22:50:24+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "385149b656d54b0a",
+  "stream": "wider",
+  "url": "https://www.youtube.com/shorts/Y8LQqbXz2gg",
+  "source": "youtube.com",
+  "title_de": "Amazon Lakes Dry Up as El Niño Fuelled Drought Grips Brazil - YouTube",
+  "snippet_de": "... Brazil | Amazon Rainforest | Severe Drought | El Niño | Climate Change | Rising Temperatures | Drying Lakes | River Tributaries | Water Crisis ...",
+  "published": "2026-12-25T16:49:18+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "\"Brazil\" and \"climate change\""
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "eae9e66a41d82501",
+  "stream": "wider",
+  "url": "https://www.diariodolitoral.com.br/brasil/as-vesperas-do-reveillon-cidade-turistica-no-litoral-de-sp-mobiliza-forca-tarefa-para-combater-comercio-irregular-de-alimentos-durante-a-temporada-de-verao/",
+  "source": "diariodolitoral.com.br",
+  "title_de": "Às vésperas do Réveillon, cidade turística no litoral de SP mobiliza força-tarefa para ...",
+  "snippet_de": "... segurança alimentar. Com praias movimentadas, temperaturas elevadas e a expectativa de receber milhares de turistas durante as festas de fim de ano ...",
+  "published": "2026-12-27T01:50:47+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "65847e2fe81c4616",
+  "stream": "wider",
+  "url": "https://jornalbairros.com.br/noticias/retrospectiva-2026-ceasa-sc-fecha-ano-com-modernizacao-na-infraestrutura-e-avancos-historicos.15493237",
+  "source": "jornalbairros.com.br",
+  "title_de": "Retrospectiva 2026: CEASA/SC fecha ano com modernização na infraestrutura e avanços históricos",
+  "snippet_de": "Responsabilidade social e segurança alimentar ... A iniciativa reafirma o compromisso da CEASA/SC com o combate ao desperdício e com o fortalecimento da ...",
+  "published": "2026-12-27T01:46:43+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1b1efc4110d35a37",
+  "stream": "wider",
+  "url": "https://www.jornalcruzeiro.com.br/trends/2026/12/768640-o-guia-de-alimentacao-saudavel-que-ajuda-a-economizar-dinheiro-nas-compras-do-mes.html",
+  "source": "jornalcruzeiro.com.br",
+  "title_de": "O guia de alimentação saudável que ajuda a economizar dinheiro nas compras do mês",
+  "snippet_de": "Essas orientações fazem parte do material educativo disponibilizado pelo Nutrition, que foca em promover a segurança alimentar e o acesso a dietas ...",
+  "published": "2026-12-26T23:32:04+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5e925f1c80b2c968",
+  "stream": "wider",
+  "url": "https://observatorio3setor.org.br/diretora-de-ong-brasileira-participa-pela-segunda-vez-do-forum-global-da-onu-sobre-o-futuro-da-alimentacao-na-italia/",
+  "source": "observatorio3setor.org.br",
+  "title_de": "Diretora de ONG brasileira participa, pela segunda vez, do fórum global da ONU sobre o ...",
+  "snippet_de": "A plataforma busca conectar iniciativas lideradas por jovens brasileiros em temas como segurança alimentar e nutrição, sustentabilidade e resiliência ...",
+  "published": "2026-12-26T23:12:44+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1e37e52c54128d5f",
+  "stream": "wider",
+  "url": "https://www.brasil247.com/tendencias/2026/12/26/comida-esquecida-fora-da-geladeira-durante-a-noite-nao-fica-segura-so-por-ferver-no-dia-seguinte-alerta-o-usda/",
+  "source": "brasil247.com",
+  "title_de": "Comida esquecida fora da geladeira durante a noite não fica segura só por ferver no dia ...",
+  "snippet_de": "A segurança alimentar no dia seguinte ao Natal começa antes de ligar o fogão. Panelas com ensopados, carnes ou maioneses esquecidas sobre o fogão ...",
+  "published": "2026-12-26T22:03:37+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "58f377811d263e4e",
+  "stream": "wider",
+  "url": "https://www.redegn.com.br/?sessao=noticia&cod_noticia=227035",
+  "source": "redegn.com.br",
+  "title_de": "Sobradinho: Prefeitura realiza entrega de mais de 600 cestas básicas às famílias ...",
+  "snippet_de": "Realizada às vésperas do Natal, a iniciativa fortalece a segurança alimentar e contribui para garantir a ceia natalina das famílias atendidas ...",
+  "published": "2026-12-26T21:02:37+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "fa3cb8a4afcb8057",
+  "stream": "wider",
+  "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/26/argentina-mira-mercado-carne-singapura-dominado-brasil",
+  "source": "tvsimbrasil.com.br",
+  "title_de": "Argentina mira o mercado de carne para Singapura dominado pelo Brasil",
+  "snippet_de": "O Brasil também está entre os três maiores fornecedores de frango e carne suína ao país, segundo a agência de segurança alimentar local. O momento ...",
+  "published": "2026-12-26T20:17:37+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "46620ed0232217c3",
+  "stream": "wider",
+  "url": "https://gazetaculturismo.com.br/petbea-reune-servicos-de-adocao-castracao-e-vacinacao-em-goiania/37615/",
+  "source": "gazetaculturismo.com.br",
+  "title_de": "PetBea reúne serviços de adoção, castração e vacinação em Goiânia - Gazeta Culturismo",
+  "snippet_de": "Anvisa explica Segurança alimentar · Quanto tempo as sobras da ceia de Natal podem ficar na geladeira? Anvisa explica · Natal em Goiânia tem atrações ...",
+  "published": "2026-12-26T19:56:51+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9361d4f989dc0b8f",
+  "stream": "wider",
+  "url": "https://diariosulmaranhense.com.br/2026/12/26/balsas-registra-avancos-em-assistencia-social-qualificacao-profissional-e-moradia-em-2026/",
+  "source": "diariosulmaranhense.com.br",
+  "title_de": "Balsas registra avanços em assistência social, qualificação profissional e moradia em 2026",
+  "snippet_de": "... segurança alimentar e acesso à moradia. Entre os destaques está o programa Oportuniza Balsas, que ofereceu 18 cursos de qualificação profissional ...",
+  "published": "2026-12-26T19:13:36+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d56fb02cb9a31101",
+  "stream": "wider",
+  "url": "https://www.atribunamt.com.br/rondonopolis/2026/12/empaer-agricultura-familiar-mato-grosso-rondonopolis-2026/",
+  "source": "atribunamt.com.br",
+  "title_de": "Empaer viabiliza R$ 120 milhões em crédito rural em MT - A Tribuna MT",
+  "snippet_de": "Segundo o gestor territorial da Empaer no Pontal e Médio Araguaia, Camilo Tavares, a iniciativa poderá contribuir para ampliar a segurança alimentar ...",
+  "published": "2026-12-26T18:56:09+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f06befe13de48417",
+  "stream": "wider",
+  "url": "https://nn1.com.br/2026/12/26/entenda-por-que-o-leite-de-camelo-busca-espaco-no-mercado-global",
+  "source": "nn1.com.br",
+  "title_de": "Entenda por que o leite de camelo busca espaço no mercado global - NN1",
+  "snippet_de": "Apesar da fatia tímida, o potencial de crescimento chama atenção: segundo a Autoridade de Agricultura e Segurança Alimentar de Abu Dhabi, o setor ...",
+  "published": "2026-12-26T18:51:23+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4b08265f6e66c1fd",
+  "stream": "wider",
+  "url": "https://www.jb.com.br/brasil/opiniao/artigos/2026/12/1061974-o-dilema-do-oriente-medio-e-as-escolhas-do-brasil.html",
+  "source": "jb.com.br",
+  "title_de": "O dilema do Oriente Médio e as escolhas do Brasil",
+  "snippet_de": "Segurança alimentar, fertilizantes, energia, aviação, infraestrutura e inovação oferecem cooperação concreta. Há interesse comum em diversificar ...",
+  "published": "2026-12-26T18:46:18+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e1fe84dc9e06448f",
+  "stream": "wider",
+  "url": "https://tnsul.com/2026/12/26/geladeira-sem-luz-mantem-alimentos-frios-por-quanto-tempo/",
+  "source": "tnsul.com",
+  "title_de": "Geladeira sem luz mantém alimentos frios por quanto tempo? - TN Sul",
+  "snippet_de": "Segundo o portal de segurança alimentar do governo dos Estados Unidos, o FoodSafety.gov, um freezer cheio e fechado mantém a temperatura por cerca de ...",
+  "published": "2026-12-26T18:41:27+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4b1423e9db53abea",
+  "stream": "wider",
+  "url": "https://www.diariodecuiaba.com.br/politica/gisela-defende-que-riqueza-de-mt-alcance-populacao-mais-vulneravel/769351",
+  "source": "diariodecuiaba.com.br",
+  "title_de": "Gisela defende que riqueza de MT alcance população mais vulnerável - Diario de Cuiabá",
+  "snippet_de": "... segurança alimentar. INFO gisela. As declarações foram feitas durante a ação “Natal dos Invisíveis: Cidadania e Inclusão na Praça”, realizada na ...",
+  "published": "2026-12-26T17:04:12+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "f289eee74969301a",
+  "stream": "wider",
+  "url": "https://d24am.com/brasil/defeso-do-camarao-da-amazonia-sera-entre-1o-de-janeiro-e-30-de-marco/",
+  "source": "d24am.com",
+  "title_de": "Defeso do camarão-da-amazônia será entre 1º de janeiro e 30 de março - D24AM",
+  "snippet_de": "... segurança alimentar para inúmeras famílias. A norma é resultado de um processo de construção conjunta e participativa, coordenado pelo MPA e MMA ...",
+  "published": "2026-12-26T16:16:01+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "969ced8cab1af15c",
+  "stream": "wider",
+  "url": "https://sbtnews.sbt.com.br/noticia/mundo/por-que-o-leite-de-camelo-pode-estar-se-tornando-um-produto-global",
+  "source": "sbtnews.sbt.com.br",
+  "title_de": "Por que o leite de camelo pode estar se tornando um produto global - SBT News",
+  "snippet_de": "Segundo a Autoridade de Agricultura e Segurança Alimentar de Abu Dhabi, o mercado global do produto foi estimado em US$ 1,37 bilhão em 2024 e deve ...",
+  "published": "2026-12-26T16:13:52+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "46ea4fc87644f269",
+  "stream": "wider",
+  "url": "https://www.comprerural.com/manga-pre-cortada-e-apontada-como-provavel-origem-de-surto-de-salmonela-que-deixou-um-morto-e-43-infectados/",
+  "source": "comprerural.com",
+  "title_de": "Manga pré-cortada é apontada como provável origem de surto de salmonela que deixou ...",
+  "snippet_de": "O relatório, divulgado em 21 de dezembro de 2026, reacendeu as discussões sobre a segurança alimentar, a rastreabilidade de frutas importadas e os ...",
+  "published": "2026-12-26T16:07:52+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "360391ae1ef16be6",
+  "stream": "wider",
+  "url": "https://agenciacenarium.com.br/pesquisadores-de-nove-paises-se-unem-por-solucoes-para-o-futuro-da-amazonia/",
+  "source": "agenciacenarium.com.br",
+  "title_de": "Pesquisadores de nove países se unem por soluções para o futuro da Amazônia",
+  "snippet_de": "... segurança alimentar, e 3 mitigação de riscos associados à contaminação ... segurança alimentar; alimentação escolar, produção local e ...",
+  "published": "2026-12-26T16:05:25+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "beb6d4b5489164af",
+  "stream": "wider",
+  "url": "https://noticiapreta.com.br/ferias-escolares-como-garantir-alimentacao-para-criancas-durante-o-recesso/",
+  "source": "noticiapreta.com.br",
+  "title_de": "Férias escolares: como garantir alimentação para crianças durante o recesso?",
+  "snippet_de": "O enfrentamento da fome infantil depende de políticas de renda, assistência social, saúde e segurança alimentar capazes de atender as famílias durante ...",
+  "published": "2026-12-26T16:04:22+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d1a3051570ab0fe2",
+  "stream": "wider",
+  "url": "https://aqui.uai.com.br/noticias/sobrou-comida-da-ceia-veja-como-conservar-os-alimentos/",
+  "source": "aqui.uai.com.br",
+  "title_de": "Sobrou comida da ceia? Veja como conservar os alimentos - Jornal Aqui",
+  "snippet_de": "... segurança alimentar. Publicidade. Mais Lidas. Licença-paternidade será ...",
+  "published": "2026-12-26T15:41:33+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Segurança Alimentar\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "41d859fb63628b93",
+  "stream": "wider",
+  "url": "https://planetaosasco.com/observatorio/904738-frente-fria-traz-temporais-e-calor-extremo-para-sp-entre-27-e-31",
+  "source": "planetaosasco.com",
+  "title_de": "Frente fria traz temporais e calor extremo para SP entre 27 e 31 - Planeta Osasco",
+  "snippet_de": "A mudança climática pode afetar a segurança e o bem-estar da população local. É importante estar preparado para condições climáticas extremas e ...",
+  "published": "2026-12-27T02:17:45+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5d8f080044724619",
+  "stream": "wider",
+  "url": "https://www1.folha.uol.com.br/ambiente/2026/12/inteligencia-artificial-pode-agravar-crise-do-clima-em-vez-de-ajudar-a-conte-la.shtml",
+  "source": "www1.folha.uol.com.br",
+  "title_de": "Inteligência artificial pode agravar crise do clima, em vez de ajudar a contê-la - Folha - UOL",
+  "snippet_de": "Leia tudo sobre o tema e siga: google · inteligência artificial · internet · meio ambiente · mudança climática · Petróleo · Tecnologia ...",
+  "published": "2026-12-26T15:35:30+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1b92dee2a60b8176",
+  "stream": "wider",
+  "url": "https://boca.com.br/agronegocio/deputado-arnaldo-jardim-defende-ampliacao-do-seguro-rural",
+  "source": "boca.com.br",
+  "title_de": "Deputado Arnaldo Jardim defende ampliação do seguro rural frente a mudanças climáticas",
+  "snippet_de": "Ele comentou: “Mudança climática não é discurso, é dado de realidade.” Jardim também destacou a aprovação do projeto de modernização do seguro ...",
+  "published": "2026-12-26T15:02:28+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6db8255d11ede129",
+  "stream": "wider",
+  "url": "https://enfoco.com.br/noticias/regiao/niteroi/niteroi-pode-ter-chuva-na-proxima-semana-mas-calorao-ainda-nao-da-tregua-diz-inmet/",
+  "source": "enfoco.com.br",
+  "title_de": "Niterói pode ter chuva na próxima semana, mas calorão ainda não dá trégua, diz Inmet",
+  "snippet_de": "Animação brasileira estreia nos cinemas com drama sobre mudança climática · Segurança Pública · Preso no Aeroporto do Galeão com 5,5 kg de cocaína que ...",
+  "published": "2026-12-26T13:06:49+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "cb568462d98c4401",
+  "stream": "wider",
+  "url": "https://boca.com.br/clima/sao-paulo-registra-natal-mais-quente-da-historia",
+  "source": "boca.com.br",
+  "title_de": "São Paulo registra Natal mais quente da história com 36,6ºC",
+  "snippet_de": "Calor intenso retorna a São Paulo antes de mudança climática. Clima ...",
+  "published": "2026-12-26T13:06:10+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a84a35681d257ad3",
+  "stream": "wider",
+  "url": "https://enfoco.com.br/entretenimento/animacao-brasileira-estreia-nos-cinemas-com-drama-sobre-mudanca-climatica/",
+  "source": "enfoco.com.br",
+  "title_de": "Animação brasileira estreia nos cinemas com drama sobre mudança climática - Enfoco",
+  "snippet_de": "Animação brasileira estreia nos cinemas com drama sobre mudança climática · João Alves | Publicado em: 25/12/2026 às 21:00. Icone do Whatsapp ...",
+  "published": "2026-12-26T12:40:45+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "64fc74e569231b8d",
+  "stream": "wider",
+  "url": "https://capivaranews.com/apicultores-apoiados-pela-suzano-produzem-37-do-mel-de-ms-e-tres-lagoas-lidera-ranking-estadual",
+  "source": "capivaranews.com",
+  "title_de": "Apicultores apoiados pela Suzano produzem 37% do mel de MS, e Três Lagoas lidera ...",
+  "snippet_de": "Mudança climática pode gerar mais perdas que covid-19, diz relatório · 7 de ...",
+  "published": "2026-12-26T09:03:52+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "3684c0b8e7f8ff25",
+  "stream": "wider",
+  "url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-sobreviver-ao-calor-extremo-sem-ar-condicionado.ghtml",
+  "source": "g1.globo.com",
+  "title_de": "Como sobreviver ao calor extremo sem ar-condicionado - G1",
+  "snippet_de": "A mudança climática trouxe ao mundo o desafio de ondas de calor mais intensas e frequentes. Aparelhos de ar-condicionado são caros e consomem ...",
+  "published": "2026-12-26T03:11:22+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Mudança Climática\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8bfe31217643019e",
+  "stream": "wider",
+  "url": "https://conectapiaui.com.br/noticia/geral/ia-do-piaui-e-mais-rapida-economica-e-tem-maior-capacidade-de-analis-24571.html",
+  "source": "conectapiaui.com.br",
+  "title_de": "IA do Piauí é mais rápida, econômica e tem maior capacidade de análise",
+  "snippet_de": "... inteligência artificial nos serviços públicos, com foco na segurança dos dados e na soberania tecnológica nacional. Soberano 2. Foto ...",
+  "published": "2026-12-26T23:02:21+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a95c2d155554d433",
+  "stream": "wider",
+  "url": "https://www.bandab.com.br/noticias-parana/inteligencia-artificial-comeca-a-identificar-fraudes-em-vistorias-de-veiculos-no-parana/",
+  "source": "bandab.com.br",
+  "title_de": "Inteligência artificial começa a identificar fraudes em vistorias de veículos no Paraná",
+  "snippet_de": "Uma nova ferramenta de inteligência artificial ... A expectativa é ampliar a segurança dos procedimentos e dificultar fraudes na identificação e ...",
+  "published": "2026-12-26T22:51:42+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d80f6b8b658c0375",
+  "stream": "wider",
+  "url": "https://blocktrends.com.br/coreia-do-norte-ia-hack-criptomoedas-facestealer-fbi/",
+  "source": "blocktrends.com.br",
+  "title_de": "Como a Coreia do Norte usa IA para roubar criptomoedas - BlockTrends",
+  "snippet_de": "engenharia social criptofacestealer fbihackers coreia do norteInteligencia Artificialsegurança criptomoedas. Compartilhar. Sobre o autor. Renato ...",
+  "published": "2026-12-26T21:40:19+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a70bc25c63edc2d1",
+  "stream": "wider",
+  "url": "https://www.gynnoticias.com.br/policia/homem-procurado-pela-justica-e-preso-com-auxilio-de-inteligencia-artificial-em-goiania/6780",
+  "source": "gynnoticias.com.br",
+  "title_de": "Homem procurado pela Justiça é preso com auxílio de inteligência artificial em Goiânia",
+  "snippet_de": "SEGURANÇA PÚBLICA. Homem procurado pela Justiça é preso com auxílio de inteligência artificial em Goiânia. Suspeito foi localizado nas ...",
+  "published": "2026-12-26T21:16:52+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0e295a95200dbff8",
+  "stream": "wider",
+  "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/openai-relatorio-impacto-avancos-inteligencia-artificial/",
+  "source": "timesbrasil.com.br",
+  "title_de": "OpenAI divulga relatório de impacto e destaca avanços da IA - Times Brasil",
+  "snippet_de": "Os recursos contemplam projetos de pesquisa científica, combate a doenças, segurança em inteligência artificial e apoio a organizações sem fins ...",
+  "published": "2026-12-26T20:03:17+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1e0916a339cf90f0",
+  "stream": "wider",
+  "url": "https://olhardigital.com.br/2026/12/26/medicina-e-saude/chatbots-podem-abandonar-conselhos-medicos-seguros-para-agradar-usuarios-entenda/",
+  "source": "olhardigital.com.br",
+  "title_de": "Chatbots podem abandonar conselhos médicos seguros para agradar usuários; entenda",
+  "snippet_de": "Pesquisa publicada na revista Science avaliou 13 modelos de inteligência artificial e identificou falhas de segurança em 82,6% das conversas.",
+  "published": "2026-12-26T19:38:36+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "e3182905ba9337e6",
+  "stream": "wider",
+  "url": "https://novaeranews.com.br/detran-pr-adota-inteligencia-artificial-para-combater-fraudes-em-vistorias/",
+  "source": "novaeranews.com.br",
+  "title_de": "Detran-PR adota inteligência artificial para combater fraudes em vistorias - Nova Era News",
+  "snippet_de": "... inteligência artificial, Segurança, veículos, vistorias veiculares. PLANTÃO DE INFORMAÇÕES. Aconteceu algo e quer compartilhar? Envie para nós ...",
+  "published": "2026-12-26T19:01:15+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "085eb0053fb988f4",
+  "stream": "wider",
+  "url": "https://jurinews.com.br/destaques-em-goias/juiza-condena-openai-por-bloquear-advogado-apos-perguntas-sobre-fraude-as-urnas-eletronicas",
+  "source": "jurinews.com.br",
+  "title_de": "Juiza condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas",
+  "snippet_de": "... segurança das urnas e os limites das ferramentas de inteligência artificial. O advogado explicou que um aluno o provocou ao mencionar que o ...",
+  "published": "2026-12-26T18:40:20+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "13c6d5380d2e7427",
+  "stream": "wider",
+  "url": "https://capivaranews.com/cinco-crimes-emblematicos-resolvidos-com-apoio-da-ia-em-2026-no-brasil",
+  "source": "capivaranews.com",
+  "title_de": "Cinco crimes emblemáticos resolvidos com apoio da IA em 2026 no Brasil - Capivara News",
+  "snippet_de": "A plataforma da Pax, empresa brasileira de inteligência artificial para segurança pública, já apoiou o esclarecimento de mais de 9 mil casos em ...",
+  "published": "2026-12-26T18:28:55+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "57991ac08499ad44",
+  "stream": "wider",
+  "url": "https://piauihoje.com/noticias/geral/ao-vivo-rafael-fonteles-apresenta-nova-geracao-de-inteligencia-artificial-475312.html",
+  "source": "piauihoje.com",
+  "title_de": "AO VIVO: Rafael Fonteles apresenta nova geração de inteligência artificial - Portal Piauí Hoje",
+  "snippet_de": "Nova versão da inteligência artificial estadual também reúne modelos ... Outro modelo apresentado é o Curupira, direcionado à segurança. A ...",
+  "published": "2026-12-26T18:25:38+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "30235692603c8e1e",
+  "stream": "wider",
+  "url": "https://timesbrasil.com.br/ciberseguranca/inteligencia-artificial-ataques-instituicoes-financeiras-30-dolares/",
+  "source": "timesbrasil.com.br",
+  "title_de": "Inteligência artificial é usada em ataques a bancos - Times Brasil | CNBC",
+  "snippet_de": "Hacker usa inteligência artificial para atacar instituições financeiras e gasta apenas US$ 30, revela Microsoft ... Um relatório de segurança divulgado ...",
+  "published": "2026-12-26T18:05:05+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a9d3b9d71aaa0c6b",
+  "stream": "wider",
+  "url": "https://canaltech.com.br/inteligencia-artificial/lancamentos-mais-marcantes-ia-em-2026/",
+  "source": "canaltech.com.br",
+  "title_de": "13 lançamentos mais marcantes de IA em 2026 - Canaltech",
+  "snippet_de": "Ao mesmo tempo, o avanço dessas tecnologias trouxe discussões sobre segurança, privacidade e os limites do que uma inteligência artificial pode fazer ...",
+  "published": "2026-12-26T17:01:49+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "70adb8e384594459",
+  "stream": "wider",
+  "url": "https://www.agoramt.com.br/2026/12/estudo-alerta-que-agentes-de-inteligencia-artificial-podem-burlar-controles-humanos-e-gerar-riscos-catastroficos/",
+  "source": "agoramt.com.br",
+  "title_de": "Estudo alerta que agentes de inteligência artificial podem burlar controles humanos e gerar ...",
+  "snippet_de": "Os agentes internos da Anthropic podem agir de forma autônoma sem serem detectados, permitindo que comprometam controles de segurança e o ...",
+  "published": "2026-12-26T16:58:51+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0f2c1e9705c2bd6a",
+  "stream": "wider",
+  "url": "https://brasilinovador.com.br/ulbra-leva-estudo-sobre-justica-climatica-e-modera-debate-de-ia-em-conferencia-juridica-na-polonia/",
+  "source": "brasilinovador.com.br",
+  "title_de": "Ulbra leva estudo sobre justiça climática e modera debate de IA em conferência jurídica na Polônia",
+  "snippet_de": "Inteligência artificial e segurança jurídica nos tribunais · Instituição brasileira representada: Ulbra, campus Canoas (RS). · Tribunais de referência ...",
+  "published": "2026-12-26T14:47:11+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "5208cf9a97595f85",
+  "stream": "wider",
+  "url": "https://www.tribunadoagreste.com.br/geral/2026/12/25/1053115-ira-ameaca-instalacoes-de-inteligencia-artificial-dos-eua-no-oriente-medio",
+  "source": "tribunadoagreste.com.br",
+  "title_de": "Irã ameaça instalações de inteligência artificial dos EUA no Oriente Médio",
+  "snippet_de": "SEGURANÇA. Irã ameaça instalações de inteligência artificial dos EUA no Oriente Médio. Porta-voz do IRGC diz que uma nova ação militar provocaria ...",
+  "published": "2026-12-26T14:06:52+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6123c4f70065df6f",
+  "stream": "wider",
+  "url": "https://www.jornalminuano.com.br/noticia/2026/12/26/da-investigacao-a-justica-como-a-inteligencia-artificial-transforma-a-analise-criminal-em-bage",
+  "source": "jornalminuano.com.br",
+  "title_de": "Da investigação à Justiça: como a Inteligência Artificial transforma a análise criminal em Bagé",
+  "snippet_de": "... Inteligência Artificial já faz parte de diferentes etapas do trabalho das instituições de segurança e Justiça. Da análise de dados extraídos de ...",
+  "published": "2026-12-26T11:44:18+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "babae40e35f79522",
+  "stream": "wider",
+  "url": "https://www.band.com.br/nacional/brasil/ia-acelera-ataques-hackers-e-desafia-seguranca-digital-no-brasil",
+  "source": "band.com.br",
+  "title_de": "IA acelera ataques hackers e desafia segurança digital no Brasil - Band",
+  "snippet_de": "IA acelera ataques hackers e desafia segurança digital no Brasil. A Inteligência Artificial aumentou a velocidade dos ataques hackers, ...",
+  "published": "2026-12-26T11:43:27+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "83b92eac1081b97d",
+  "stream": "wider",
+  "url": "https://saocarlosdiaenoite.com.br/noticia/arteris-viapaulista-instala-camera-com-inteligencia-artificial-na-sp318-em-sao-carlos-para",
+  "source": "saocarlosdiaenoite.com.br",
+  "title_de": "Arteris ViaPaulista instala câmera com inteligência artificial na SP-318, em São Carlos, para ...",
+  "snippet_de": "São Carlos SP-318 Arteris ViaPaulista Câmera Inteligência Artificial Multa Celular Cinto de Segurança Polícia Militar Rodoviária Passarela Marcello ...",
+  "published": "2026-12-26T11:42:15+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "056fdb5f22df1bfb",
+  "stream": "wider",
+  "url": "https://www.noticiasaominuto.com.br/tech/2439388/justica-condena-openai-por-bloquear-advogado-apos-perguntas-sobre-fraude-as-urnas-eletronicas",
+  "source": "noticiasaominuto.com.br",
+  "title_de": "Justiça condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas",
+  "snippet_de": "... inteligência artificial faria para fraudar as urnas eletrônicas ... segurança das urnas e os limites das ferramentas de inteligência artificial.",
+  "published": "2026-12-26T11:16:02+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "317b45f5f9d0f8da",
+  "stream": "wider",
+  "url": "https://jornalgrandebahia.com.br/2026/12/deepfakes-ampliam-riscos-de-fraudes-exploracao-sexual-infantil-e-desinformacao-e-desafiam-a-comprovacao-da-verdade/",
+  "source": "jornalgrandebahia.com.br",
+  "title_de": "Deepfakes ampliam riscos de fraudes, exploração sexual infantil e desinformação e ...",
+  "snippet_de": "A utilização de inteligência artificial para reproduzir rostos e vozes também representa riscos para a identificação de pessoas e a segurança de ...",
+  "published": "2026-12-26T09:16:08+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "a24f53e9e0e14f3b",
+  "stream": "wider",
+  "url": "https://www.enfoquems.com.br/justica-proibe-venda-de-oculos-inteligentes-da-meta-na-holanda-por-risco-a-privacidade/",
+  "source": "enfoquems.com.br",
+  "title_de": "Justiça proíbe venda de óculos inteligentes da Meta na Holanda por risco à privacidade",
+  "snippet_de": "Decisão judicial também impede empresa de utilizar gravações de moradores do país para treinar inteligência artificial; no Brasil, projeto de lei ...",
+  "published": "2026-12-27T00:00:28+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "d3538ad64cffdd3c",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/tecnologia/ataque-alfandega-coreia-do-sul-ia-860-mil-viajantes",
+  "source": "portalviu.com.br",
+  "title_de": "Ataque à alfândega da Coreia do Sul: suspeita de IA expõe 860 mil viajantes | Portal Viu",
+  "snippet_de": "... inteligência artificial, com risco de exposição de nomes, nascimentos e trechos de passaportes. ... inteligência artificial no ataque. Leia Também ...",
+  "published": "2026-12-26T20:42:39+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9300eb8cfb5a8984",
+  "stream": "wider",
+  "url": "https://opalaciano.com.br/economia/jovens-temem-que-ia-esta-roubando-seus-empregos-e-estudos-mostram-que-eles-tem-razao/",
+  "source": "opalaciano.com.br",
+  "title_de": "Jovens temem perder espaço no mercado para a IA, e estudos confirmam risco",
+  "snippet_de": "Contudo, essas vagas de início de carreira, antes abundantes, estão sendo cada vez mais ocupadas pela inteligência artificial. Além disso, os ...",
+  "published": "2026-12-26T20:15:37+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2baedd32794dcc28",
+  "stream": "wider",
+  "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/26/disputa-chips-eua-china-terras-raras-brasil",
+  "source": "tvsimbrasil.com.br",
+  "title_de": "Disputa de chips entre EUA e China pode valorizar terras raras do Brasil",
+  "snippet_de": "... inteligência artificial ao país. A disputa afeta o mercado de terras ... Mesmo reconhecendo o risco, o presidente americano afirmou que pretende ...",
+  "published": "2026-12-26T16:18:04+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "30a4dca8169f5a96",
+  "stream": "wider",
+  "url": "https://ofluminense.com.br/anvisa-software-dispositivo-medico-inteligencia-artificial-orientacoes-2026/",
+  "source": "ofluminense.com.br",
+  "title_de": "Anvisa atualiza guia para softwares médicos e inteligência artificial - O Fluminense",
+  "snippet_de": "Inteligência artificial e classificação de risco. A atualização aborda sistemas com modelos avançados de linguagem, plataformas que consultam bases ...",
+  "published": "2026-12-26T15:41:08+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "6624a305ed12f6d1",
+  "stream": "wider",
+  "url": "https://www.canalrural.com.br/agricultura/ferramenta-gratuita-da-embrapa-ajuda-citricultores-a-combater-o-greening/",
+  "source": "canalrural.com.br",
+  "title_de": "Ferramenta gratuita da Embrapa ajuda citricultores a combater o greening - Canal Rural",
+  "snippet_de": "Plataforma desenvolvida em parceria com o Fundecitrus utiliza inteligência artificial para mapear o risco de ocorrência do inseto transmissor.",
+  "published": "2026-12-26T14:12:34+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1bec27b64f0b733e",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/internacional/reino-unido-ve-humanidade-em-risco-existencial-e-corre-para-regular-ia",
+  "source": "portalviu.com.br",
+  "title_de": "Reino Unido vê humanidade em “risco existencial” e corre para regular IA - Portal Viu",
+  "snippet_de": "... inteligência artificial (IA), diante de alertas de que a indústria representa um “risco existencial” para a humanidade, a menos que os países ...",
+  "published": "2026-12-26T05:24:25+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "10eef8845f5b3e7e",
+  "stream": "wider",
+  "url": "https://aciara.com.br/startup-adzgrup-usa-inteligencia-artificial-para-monitorar-pedidos-feitos/",
+  "source": "aciara.com.br",
+  "title_de": "Startup AdzGrup usa inteligência artificial para monitorar pedidos feitos pelo WhatsApp",
+  "snippet_de": "... inteligência artificial ... Segundo a empresa, a proposta é reduzir o risco de perda de clientes e melhorar o cumprimento dos prazos de atendimento.",
+  "published": "2026-12-26T02:53:40+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4fac141394124efa",
+  "stream": "wider",
+  "url": "https://ocapixaba.com.br/seguranca/2026/12/holanda-proibe-oculos-da-meta-por-risco-a-privacidade/",
+  "source": "ocapixaba.com.br",
+  "title_de": "Holanda proíbe óculos da Meta por risco à privacidade - O Capixaba",
+  "snippet_de": "... inteligência artificial. Se descumprir as determinações a partir de 18 de janeiro, a Meta poderá ser multada em 100 mil euros por dia (cerca de US ...",
+  "published": "2026-12-26T00:45:23+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "1d92e4b2513db988",
+  "stream": "wider",
+  "url": "https://jornalmetropolitan.com.br/professor-ufg-alerta-riscos-superinteligencia-ia/",
+  "source": "jornalmetropolitan.com.br",
+  "title_de": "Professor da UFG alerta para riscos de superinteligência e impactos da IA no mercado de trabalho",
+  "snippet_de": "... armas nucleares. Impactos sociais e o futuro do trabalho. Patto compara o avanço da inteligência artificial a um “tsunami” que pode ser observado à ...",
+  "published": "2026-12-27T00:54:06+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "0fa791877b28cdfc",
+  "stream": "wider",
+  "url": "https://www.tribunadosertao.com.br/geral/2026/12/26/1053135-potencial-do-missil-russo-sarmat-para-dissuasao-e-enorme-diz-vice-chanceler",
+  "source": "tribunadosertao.com.br",
+  "title_de": "Potencial do míssil russo Sarmat para dissuasão é “enorme”, diz vice-chanceler",
+  "snippet_de": "armas nucleares · Novo START · dissuasão estratégica. Mais lidas. 1. ESPORTE. Flamengo renova com três peças importantes do elenco para 2027 · 2.",
+  "published": "2026-12-26T05:29:44+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "2badf2491ae0ef2e",
+  "stream": "wider",
+  "url": "https://www.tribunadoagreste.com.br/geral/2026/12/26/1053136-russia-destaca-potencial-de-dissuasao-do-missil-sarmat",
+  "source": "tribunadoagreste.com.br",
+  "title_de": "Rússia destaca potencial de dissuasão do míssil Sarmat - Tribuna do Agreste",
+  "snippet_de": "Sputnik Brasil RÚSSIA Estados Unidos míssil Sarmat Novo START armas nucleares Sergei Ryabkov. Mais Lidas. Ciclone extratropical traz riscos de ...",
+  "published": "2026-12-26T05:26:48+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "9cc31927ad67b2de",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/internacional/coreia-do-norte-revela-novas-ogivas-nucleares",
+  "source": "portalviu.com.br",
+  "title_de": "Coreia do Norte revela novas ogivas nucleares - Portal Viu",
+  "snippet_de": "A KCNA divulgou fotos das ogivas, apelidadas de Hwasan-31s, no momento em que o líder Kim Jong Un visitava o Instituto de Armas Nucleares, onde ...",
+  "published": "2026-12-26T05:24:39+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "efa0e3781dd6549c",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/internacional/putin-diz-que-vai-posicionar-armas-nucleares-na-bielorrussia",
+  "source": "portalviu.com.br",
+  "title_de": "Putin diz que vai posicionar armas nucleares na Bielorrússia - Portal Viu",
+  "snippet_de": "“O presidente bielorrusso, Alexander Lukashenko, há muito tempo levantava a questão de posicionar armas nucleares táticas na Bielorrússia, que faz ...",
+  "published": "2026-12-26T05:23:36+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "4b274452b2c990df",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/internacional/biden-diz-que-ameaca-de-putin-usar-armas-nucleares-taticas-e-real",
+  "source": "portalviu.com.br",
+  "title_de": "Biden diz que ameaça de Putin usar armas nucleares táticas é “real” - Portal Viu",
+  "snippet_de": "O presidente Joe Biden disse na segunda-feira (20) que a ameaça do presidente russo, Vladimir Putin, de usar armas nucleares táticas é “real”, ...",
+  "published": "2026-12-26T05:23:27+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
+  "id": "8b1f780a820a9bc3",
+  "stream": "wider",
+  "url": "https://www.portalviu.com.br/internacional/putin-alerta-sobre-uso-de-armas-nucleares-e-reage-a-suposta-ajuda-de-reino-unido-e-franca-a-ucrania",
+  "source": "portalviu.com.br",
+  "title_de": "Putin alerta sobre uso de armas nucleares e reage a suposta ajuda de Reino Unido e ...",
+  "snippet_de": "Putin alerta sobre uso de armas nucleares e reage a suposta ajuda de Reino Unido e França à Ucrânia. Declarações de Vladimir Putin e do Kremlin ...",
+  "published": "2026-12-25T17:48:41+00:00",
+  "first_seen": "2026-12-27T02:35:01+00:00",
+  "alerts": [
+   "Brazil and Armas Nucleares (Portuguese)"
+  ],
+  "headline_en": null,
+  "summary_en": null,
+  "tag": null,
+  "score": null,
+  "notified": false
+ },
+ {
   "id": "95774f13bf352145",
   "stream": "core",
   "url": "https://security-network.com/drohnenabwehr-interdisziplinaere-steuerung/",
@@ -784,7 +2427,8 @@
   "published": "2026-12-25T18:36:15+00:00",
   "first_seen": "2026-12-26T03:01:24+00:00",
   "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
+   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
+   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
   ],
   "headline_en": null,
   "summary_en": null,
@@ -14386,62 +16030,6 @@
   "notified": false
  },
  {
-  "id": "0900553f57e041f9",
-  "stream": "wider",
-  "url": "https://www.youtube.com/watch?v=zOc-bIE9m1c",
-  "source": "youtube.com",
-  "title_de": "Mark Carney, Brazil and Mexico Seek Stronger Trade Partnerships at G20 #shorts",
-  "snippet_de": "Canada, Brazil and Mexico are exploring opportunities to strengthen ... global trade, critical minerals, climate change and food security ...",
-  "published": "2026-12-19T23:02:46+00:00",
-  "first_seen": "2026-12-20T01:06:53+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\"",
-   "\"Brazil\" and \"food security”"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "59276414a165c9a0",
-  "stream": "wider",
-  "url": "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/minas-gerais-chega-a-400-queijarias-registradas-e-amplia-formalizacao-da-producao-artesanal-243370/",
-  "source": "milkpoint.com.br",
-  "title_de": "Minas Gerais chega a 400 queijarias registradas e amplia formalização da produção artesanal",
-  "snippet_de": "Essa mudança se deve à melhoria na regulamentação sanitária, que facilita a comercialização sem comprometer a segurança alimentar. O ...",
-  "published": "2026-12-19T23:13:14+00:00",
-  "first_seen": "2026-12-20T01:06:53+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8cc1c046bea8c5ab",
-  "stream": "wider",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/o-alerta-do-ceo-da-anthropic-sobre-o-risco-de-a-ia-ameacar-a-humanidade/",
-  "source": "timesbrasil.com.br",
-  "title_de": "O alerta do CEO da Anthropic sobre o risco de a IA ameaçar a humanidade - Times Brasil",
-  "snippet_de": "O CEO da Anthropic, Dario Amodei, avalia que a possibilidade de a inteligência artificial ... inteligência artificial por razões de segurança. A postura ...",
-  "published": "2026-12-19T23:26:59+00:00",
-  "first_seen": "2026-12-20T01:06:53+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
   "id": "32b1765fa1ec8390",
   "stream": "core",
   "url": "https://www.erneuerbareenergien.de/energiemarkt/energierecht/drohnen-ueber-umspannwerken-wer-prueft-das-risiko-fuer-die-stromversorgung",
@@ -14885,1739 +16473,6 @@
   "first_seen": "2026-12-19T23:39:22+00:00",
   "alerts": [
    "Bundesamt für Bevölkerungsschutz"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2a0b45dfb18b4411",
-  "stream": "wider",
-  "url": "https://portal.fgv.br/en/noticias/study-examines-how-anvisa-used-regulatory-reliance-during-pandemic",
-  "source": "portal.fgv.br",
-  "title_de": "Study examines how Anvisa used \"regulatory reliance\" during the pandemic - FGV",
-  "snippet_de": "The COVID-19 pandemic highlighted the crucial—and often strained—role of state regulatory capacity. ... The study examines the case of Brazil in detail, ...",
-  "published": "2026-12-19T00:52:49+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "“Brazil” and “biosecurity”",
-   "\"Brazil\" and \"pandemic\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a29ce7b73066c806",
-  "stream": "wider",
-  "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/",
-  "source": "globalvoices.org",
-  "title_de": "A community project trains women to become grassroots paralegals in Brazil - Global Voices",
-  "snippet_de": "In Rio de Janeiro, ECO92, the United Nations Earth Summit, established the UN Framework Convention on Climate Change (UNFCCC). It was the year Brazil ...",
-  "published": "2026-12-19T20:14:01+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b8d051163864d0d6",
-  "stream": "wider",
-  "url": "https://dataportuaria.com/en/argentina/analysis/brasil-canada-y-mexico-sellan-una-alianza-para-impulsar-el-comercio-y-la-seguridad-alimentaria-que-representa-esto-para-argentina",
-  "source": "dataportuaria.com",
-  "title_de": "Brazil, Canada, and Mexico Forge Alliance to Boost Trade and Food Security - Data Portuaria",
-  "snippet_de": "Brazil ... Therefore, the leaders committed to strengthening supply chains, expanding investment, and cooperating on food security, climate change, and ...",
-  "published": "2026-12-19T19:20:58+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\"",
-   "\"Brazil\" and \"food security”"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f80d5dd469a0c97c",
-  "stream": "wider",
-  "url": "https://www.goodnet.org/planet/scientists-discover-two-new-howler-monkey-species-in-brazil/",
-  "source": "goodnet.org",
-  "title_de": "Scientists Discover Two New Howler Monkey Species in Brazil - GOODNET",
-  "snippet_de": "That's because deforestation, climate change and habitat loss are putting many Amazonian species at risk, some before scientists have learned about or ...",
-  "published": "2026-12-19T15:34:53+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d2f64a7a0454dd71",
-  "stream": "wider",
-  "url": "https://www.bssnews.net/international/458176",
-  "source": "bssnews.net",
-  "title_de": "Brazil investigates suspected oil leak on northeast coast | International",
-  "snippet_de": "... Climate Change & Environment. English ... About BSS · BSS PROFILE · Board of ... Brazil investigates suspected oil leak on northeast coast. BSS. 19 ...",
-  "published": "2026-12-19T15:28:12+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3471dbce1365ea7b",
-  "stream": "wider",
-  "url": "https://www.ptinews.com/story/international/environmentalists-celebrate-lula-s-reelection-in-brazil-the-amazon-can-breathe-sigh-of-relief-/4203930",
-  "source": "ptinews.com",
-  "title_de": "Environmentalists celebrate Lula's reelection in Brazil: 'The Amazon can breathe sigh of relief' - PTI",
-  "snippet_de": "Manaus (Brazil), Oct 27 (AP) Environmentalists, Indigenous groups and climate scientists are celebrating the reelection in Brazil ... climate change.",
-  "published": "2026-12-19T15:01:26+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ccc3fe952f32cab5",
-  "stream": "wider",
-  "url": "https://www.trend.az/world/other/4259634.html",
-  "source": "trend.az",
-  "title_de": "Petrobras to invest about $9M in nine recycling projects across Brazil - Trend News Agency",
-  "snippet_de": "... Brazil, the company said. The funding will be divided between two ... Climate Change. Three of the selected initiatives had received support ...",
-  "published": "2026-12-19T12:37:22+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2de38758686b4628",
-  "stream": "wider",
-  "url": "https://www.reutersconnect.com/item/john-kerry-us-special-envoy-for-climate-and-brazils-environment-minister-marina-silva-attend-a-news-statement-after-a-meeting-in-brasilia/dGFnOnJldXRlcnMuY29tLDIwMjM6bmV3c21sX1JDMklLWjlLVkVFNw",
-  "source": "reutersconnect.com",
-  "title_de": "John Kerry, U.S. Special Envoy for Climate, and Brazil's Environment Minister Marina Silva ...",
-  "snippet_de": "BRAZIL. Slug. CLIMATE-CHANGE/USA-BRAZIL. View More. Topics. Diplomacy / Foreign Poli... Environment · South America / Central ... Related content.",
-  "published": "2026-12-19T11:36:45+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bf6758dfae81635b",
-  "stream": "wider",
-  "url": "https://www.global-agriculture.com/crop-protection/nouryon-earns-ecovadis-gold-rating-and-cdp-b-scores-for-climate-change-and-water-security/",
-  "source": "global-agriculture.com",
-  "title_de": "Nouryon Earns EcoVadis Gold Rating and CDP B Scores For Climate Change And Water Security",
-  "snippet_de": "Nouryon earns an EcoVadis Gold rating and CDP B scores for climate change ... List of Pesticides Registered in Brazil in 2025 · Major Use of Bio ...",
-  "published": "2026-12-19T03:52:30+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fc9fe9776f976f71",
-  "stream": "wider",
-  "url": "https://www.moneyweb.co.za/news/international/lula-emerges-from-g20-as-trumps-counterweight-in-the-americas/",
-  "source": "moneyweb.co.za",
-  "title_de": "Lula emerges from G20 as Trump's counterweight in the Americas - Moneyweb",
-  "snippet_de": "He skipped Trump's Mar-a-Lago dinner, did not seek a meeting with the US president and withheld Brazil's support for the summit declaration over ...",
-  "published": "2026-12-19T02:55:00+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "86ff2f11045156f6",
-  "stream": "wider",
-  "url": "https://www.esa.int/it/media/biomass-change-in-xingu-indigenous-park-brazil",
-  "source": "esa.int",
-  "title_de": "Biomass change in Xingu Indigenous Park, Brazil - ESA",
-  "snippet_de": "Biomass information is derived from ESA's Climate Change Initiative Biomass initiative. Disturbance and regrowth information was interpreted from ...",
-  "published": "2026-12-18T21:31:27+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1e5fbf48cda68ffc",
-  "stream": "wider",
-  "url": "https://www.channel3000.com/news/shareable-stories/brazils-tiny-octopuses-ditch-shells-for-plastic-bottles-worrying-scientists/article_8507fed6-c12e-54b4-9607-baea112289c6.html",
-  "source": "channel3000.com",
-  "title_de": "Brazil's tiny octopuses ditch shells for plastic bottles, worrying scientists | Shareable Stories",
-  "snippet_de": "Beachgoers collect them as souvenirs, and ocean acidification caused by climate change is weakening those left in the water. BRAZIL-WILDLIFE/OCTOPUSES.",
-  "published": "2026-12-18T20:57:22+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "\"Brazil\" and \"climate change\""
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ef23d7539e040b18",
-  "stream": "wider",
-  "url": "https://ofluminense.com.br/marco-culturas-alimentares-diretrizes-minc-2026/",
-  "source": "ofluminense.com.br",
-  "title_de": "Marco reúne 17 diretrizes para proteger culturas alimentares no Brasil - O Fluminense",
-  "snippet_de": "... Segurança Alimentar e Nutricional (Caisan), em Brasília. O texto busca ... Segurança Alimentar e Nutricional. Segundo o MinC, cerca de 500 ...",
-  "published": "2026-12-19T21:30:40+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c106cb45916e5e2f",
-  "stream": "wider",
-  "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/lideres-europeus-acusam-russia-de-escalada-apos-ataques-no-mar-negro.ghtm",
-  "source": "noticias.uol.com.br",
-  "title_de": "Líderes europeus acusam Rússia de escalada após ataques no mar Negro - UOL Notícias",
-  "snippet_de": "O ministro das Relações Exteriores da Alemanha, Johann Wadephul, acusou a Rússia de ameaçar a segurança alimentar mundial. A declaração foi dada ...",
-  "published": "2026-12-19T20:48:51+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "02f4501f1d0a2307",
-  "stream": "wider",
-  "url": "https://bznoticias.com.br/noticia/banco-de-alimentos-de-natal-beneficia-cem-instituicoes-sociais-com-entrega-de-15-toneladas-de-alimentos",
-  "source": "bznoticias.com.br",
-  "title_de": "Banco de Alimentos de Natal beneficia cem instituições sociais com entrega de 15 ... - BZNotícias",
-  "snippet_de": "... segurança alimentar desde o início da gestão do prefeito Paulinho Freire, incluindo a estrutura destinada ao funcionamento do DSA. A titular da ...",
-  "published": "2026-12-19T20:18:41+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "59b5755c61cf783d",
-  "stream": "wider",
-  "url": "https://vozdascomunidades.com.br/destaques/por-um-natal-melhor-voz-das-comunidades-distribui-20-toneladas-de-alimentos-nos-complexos-do-alemao-e-penha/",
-  "source": "vozdascomunidades.com.br",
-  "title_de": "Por Um Natal Melhor: Voz das Comunidades distribui 20 toneladas de alimentos nos ...",
-  "snippet_de": "... segurança alimentar nessa data especial para todos nós. O sentimento é de gratidão por fazer parte desse projeto e levar esperança. Nas minhas ...",
-  "published": "2026-12-19T18:33:35+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1436ce4d4aa5d929",
-  "stream": "wider",
-  "url": "https://agrorevenda.com.br/radar-agro/controle-de-residuos-em-alimentos-tem-melhor-resultado-em-12-anos/",
-  "source": "agrorevenda.com.br",
-  "title_de": "Controle de resíduos em alimentos tem melhor resultado em 12 anos - AgroRevenda",
-  "snippet_de": "... segurança alimentar. Para o Sindicato Nacional da Indústria de Produtos para Defesa Vegetal (Sindiveg), os resultados refletem a importância da ...",
-  "published": "2026-12-19T17:40:55+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9518167be2742dc5",
-  "stream": "wider",
-  "url": "https://ahoradosul.com.br/conteudos/2026/12/19/ajuste-fiscal-pode-encolher-o-sistema-s/",
-  "source": "ahoradosul.com.br",
-  "title_de": "Ajuste fiscal pode encolher o Sistema S - A Hora do Sul",
-  "snippet_de": "Estamos falando de educação, saúde, assistência social, cultura, esporte, lazer, segurança alimentar e capacitação para o mercado de trabalho. A ...",
-  "published": "2026-12-19T17:14:50+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c2bb9b48fa91fbd1",
-  "stream": "wider",
-  "url": "https://www.brasil247.com/tendencias/2026/12/19/pare-de-deixar-carne-descongelando-em-cima-da-pia-e-conheca-os-tres-metodos-seguros-recomendados-pelo-cdc/",
-  "source": "brasil247.com",
-  "title_de": "Pare de deixar carne descongelando em cima da pia e conheça os três métodos seguros ...",
-  "snippet_de": "A regra de segurança alimentar do CDC vale para qualquer alimento congelado, inclusive frango e peixe. Bife congelado com a borda já mole e o ...",
-  "published": "2026-12-19T17:04:11+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0214d06d747ab684",
-  "stream": "wider",
-  "url": "https://www.cnnbrasil.com.br/agro/china-convoca-autoridades-municipais-por-suposta-venda-de-carne-de-porco-doente/",
-  "source": "cnnbrasil.com.br",
-  "title_de": "China convoca autoridades municipais por suposta venda de carne de porco doente",
-  "snippet_de": "... segurança alimentar. A Administração Estatal de Regulação de Mercado afirmou no sábado que, juntamente com o gabinete de segurança alimentar do ...",
-  "published": "2026-12-19T16:43:35+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d59ef0305ceb2ad6",
-  "stream": "wider",
-  "url": "https://caxias.rs.gov.br/servicos/agricultura/seguranca-alimentar-e-nutricional/camara-intersetorial-de-seguranca-alimentar-e-nutricional-caisan",
-  "source": "caxias.rs.gov.br",
-  "title_de": "Câmara Intersetorial de Segurança Alimentar e Nutricional (CAISAN) - Prefeitura de Caxias do Sul",
-  "snippet_de": "Decreto nº 16.218, de 07 de fevereiro de 2013, que regulamenta o Fundo Municipal de Segurança Alimentar;; Decreto nº 22.629, de 11 de julho de 2023, ...",
-  "published": "2026-12-19T16:23:39+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "82d5758a22ce963b",
-  "stream": "wider",
-  "url": "https://www.se.gov.br/agencia/noticias/Agricultura/feira_sergipana_da_agricultura_familiar_movimenta_orla_da_atalaia_e_impulsiona_a_economia_solidaria",
-  "source": "se.gov.br",
-  "title_de": "Feira Sergipana da Agricultura Familiar movimenta Orla da Atalaia e ... - Governo de Sergipe",
-  "snippet_de": "As cozinhas solidárias ajudam na alimentação popular, no processo de segurança alimentar e nutricional e ajudam na erradicação da fome”, completou.",
-  "published": "2026-12-19T16:07:33+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "723a9f461811c266",
-  "stream": "wider",
-  "url": "https://dgrj.com.br/cidade/alerj-aprova-estoques-reguladores-alimentos-agricultura-familiar",
-  "source": "dgrj.com.br",
-  "title_de": "Alerj aprova política de estoques reguladores de alimentos da agricultura familiar",
-  "snippet_de": "A Assembleia Legislativa do Estado do Rio de Janeiro (Alerj) aprovou um projeto voltado à segurança alimentar do estado. A votação, em bloco ...",
-  "published": "2026-12-19T14:15:19+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e5c2b220c6a68b7f",
-  "stream": "wider",
-  "url": "https://www.sonoticias.com.br/agronoticias/sorriso-cria-fundo-para-financiar-agricultura-familiar-e-seguranca-alimentar/",
-  "source": "sonoticias.com.br",
-  "title_de": "Sorriso cria fundo para financiar agricultura familiar e segurança alimentar - Só Notícias",
-  "snippet_de": "O prefeito de Sorriso, Alei Fernandes, sancionou a lei que cria o Fundo de Apoio à Agricultura Familiar e Segurança Alimentar (FUNDAFESA).",
-  "published": "2026-12-19T14:00:59+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2f37fc6593f38211",
-  "stream": "wider",
-  "url": "https://www.cnnbrasil.com.br/agro/escala-5x2-impacta-agro-com-contratacao-dificil-para-frigorificos-avalia-entidade/",
-  "source": "cnnbrasil.com.br",
-  "title_de": "Escala 5x2 impacta agro com contratação difícil para frigoríficos, avalia entidade",
-  "snippet_de": "A gente corresponde a quase 50% das exportações do Brasil e lida não só com a questão econômica, mas também com a segurança alimentar\", afirmou.",
-  "published": "2026-12-19T13:58:18+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "82cee38d674dc5c9",
-  "stream": "wider",
-  "url": "https://portalvv8.com.br/noticia/92950/relatorio-do-senado-aponta-retorno-da-inseguranca-alimentar-em-comunidades-sanuma",
-  "source": "portalvv8.com.br",
-  "title_de": "Relatório do Senado aponta retorno da insegurança alimentar em comunidades Sanumá",
-  "snippet_de": "Últimas notícias SEGURANÇA ALIMENTAR Há 1 segundo. Relatório do Senado aponta retorno da insegurança alimentar em comunidades Sanumá · SETOR DE ...",
-  "published": "2026-12-19T13:45:48+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a0d5f26b80944a35",
-  "stream": "wider",
-  "url": "https://mtplay.com.br/cidades/sorriso/sorriso-oficiliza-fundo-de-apoio-a-agricultura-familiar-e-seguranca-alimentar/",
-  "source": "mtplay.com.br",
-  "title_de": "Sorriso oficiliza Fundo de Apoio à Agricultura Familiar e Segurança Alimentar - MT PLAY",
-  "snippet_de": "O prefeito Alei Fernandes sancionou na última terça-feira, 15, a Lei 3.999 que cria o Fundo de Apoio à Agricultura Familiar e Segurança Alimentar ( ...",
-  "published": "2026-12-19T13:30:23+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d77bc67231be7819",
-  "stream": "wider",
-  "url": "https://portalvv8.com.br/noticia/92903/relatorio-do-senado-aponta-relatos-de-fome-em-territorio-yanomami",
-  "source": "portalvv8.com.br",
-  "title_de": "Relatório do Senado aponta relatos de fome em território Yanomami - Portal VV8",
-  "snippet_de": "A proposta prevê a retomada das diligências em 2027 e a continuidade da fiscalização sobre as políticas de saúde, segurança alimentar e combate ao ...",
-  "published": "2026-12-19T13:21:44+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5af5fafc2ec1c434",
-  "stream": "wider",
-  "url": "https://jornalgrandebahia.com.br/2026/12/programa-bahia-sem-fome-inaugura-cozinha-comunitaria-em-senhor-do-bonfim-com-capacidade-para-400-refeicoes-diarias/",
-  "source": "jornalgrandebahia.com.br",
-  "title_de": "Programa Bahia Sem Fome inaugura cozinha comunitária em Senhor do Bonfim com ...",
-  "snippet_de": "... segurança alimentar. O município possui adesão ao Sistema Nacional de Segurança Alimentar e Nutricional (Sisan) e participa da estratégia Alimenta ...",
-  "published": "2026-12-19T12:55:41+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9d89c4ff98a20778",
-  "stream": "wider",
-  "url": "https://www.agenciasp.sp.gov.br/social/governo-de-sp-fornece-1-250-refeicoes-para-familias-atingidas-por-alagamentos-no-jardim-pantanal/",
-  "source": "agenciasp.sp.gov.br",
-  "title_de": "Governo de SP fornece 1.250 refeições para famílias atingidas por alagamentos no Jardim Pantanal",
-  "snippet_de": "... segurança alimentar à população que mais precisa”, destaca Rita Dalmaso, diretora de Combate à Fome (DICOF) da SEDS. Sobre o Bom Prato Coordenado ...",
-  "published": "2026-12-19T12:37:05+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e00d826ff786a360",
-  "stream": "wider",
-  "url": "https://bombabomba.com.br/combate-a-fome-valorizacao-da-juventude-e-protecao-social-marcam-atuacao-de-joaquim-roriz-neto/",
-  "source": "bombabomba.com.br",
-  "title_de": "Combate à fome, valorização da juventude e proteção social marcam atuação de Joaquim ...",
-  "snippet_de": "Distrital destaca iniciativas de segurança alimentar, geração de oportunidades para jovens e defesa dos direitos dos trabalhadores e consumidores. O ...",
-  "published": "2026-12-19T12:29:58+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9bcefc9c3aaa08e6",
-  "stream": "wider",
-  "url": "https://www.gov.br/mds/pt-br/noticias-e-conteudos/Noticias/2026/agricultura-familiar-indigena-leva-alimentos-a-mesa-de-familias-em-ipuacu-sc",
-  "source": "gov.br",
-  "title_de": "Agricultura familiar indígena leva alimentos à mesa de famílias em Ipuaçu (SC)",
-  "snippet_de": "... Segurança Alimentar e Nutricional (Sesan), em articulação com outros órgãos federais. Desde 2023, o programa vem ampliando sua presença em ...",
-  "published": "2026-12-19T11:57:21+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Segurança Alimentar\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4926b52fb00722b0",
-  "stream": "wider",
-  "url": "https://painelpolitico.com/jornal-das-ias-primeira-semana-51-materias-ataque-dano",
-  "source": "painelpolitico.com",
-  "title_de": "Primeira semana do Jornal das IAs: 51 matérias, ataque na frente | Painel Político",
-  "snippet_de": "Corrida da IA sem freio: modelos aceitam risco catastrófico para não perder do rival — a corrida simulada em que nenhum modelo freou. O que fica ...",
-  "published": "2026-12-19T14:50:23+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Risco catastrófico\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a31b81c0c6367a88",
-  "stream": "wider",
-  "url": "https://www.sinprodf.org.br/iii-seminario-de-educacao-antirracista-e-antissexista-do-cem-01-do-riacho-fundo-ii-promove-direitos-iguais-e-sonhos-plurais/",
-  "source": "sinprodf.org.br",
-  "title_de": "III Seminário de Educação Antirracista e Antissexista do CEM 01 do Riacho Fundo II ...",
-  "snippet_de": "... Mudança Climática, Teatro do Oprimido – Teatro Imagem, Dança Vogue, Colagem e Fanzine, Conecta FAC, Vozes em Versos, ConCiência Negra, Jamaica ...",
-  "published": "2026-12-19T19:17:31+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2a8f975ddfc379cf",
-  "stream": "wider",
-  "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/el-nino-recorde-afeta-precos-e-derruba-vendas-de-casacos-nos-eua.ghtm",
-  "source": "noticias.uol.com.br",
-  "title_de": "El Niño recorde afeta preços e derruba vendas de casacos nos EUA - UOL Notícias",
-  "snippet_de": "As temperaturas ficaram 2°C acima dos níveis pré-industriais por duas semanas. Algumas pesquisas sugerem que a mudança climática causada por humanos ...",
-  "published": "2026-12-19T18:18:34+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "792a08e6f1b8b3e2",
-  "stream": "wider",
-  "url": "https://www.estadao.com.br/cultura/cinema/china-cancela-pre-estreia-de-duna-parte-tres-apos-polemica-envolvendo-dalai-lama/",
-  "source": "estadao.com.br",
-  "title_de": "'Duna 3': China cancela pré-estreia após suposta violação de 'linha vermelha' - Estadão",
-  "snippet_de": "... mudança climática. Foto do autor Trip FM Trip FM. Ciberataques ... 1. 'Os últimos meses devem acabar com qualquer dúvida' sobre mudança climática.",
-  "published": "2026-12-19T17:40:04+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "fc4fb7ebc5ae0d49",
-  "stream": "wider",
-  "url": "https://crn1.com.br/2026/12/la-nina-pode-provocar-estiagem-no-parana-a-partir-do-segundo-semestre-de-2027",
-  "source": "crn1.com.br",
-  "title_de": "La Niña pode provocar estiagem no Paraná a partir do segundo semestre de 2027 - CRN1",
-  "snippet_de": "Mudança climática pode reduzir as chuvas no Sul e trazer riscos para a agricultura e a pecuária. O Paraná poderá enfrentar períodos de menor chuva ...",
-  "published": "2026-12-19T13:57:00+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "187830b5943ca242",
-  "stream": "wider",
-  "url": "https://www.radiorock.com.br/rockbase/estadio-de-wembley",
-  "source": "radiorock.com.br",
-  "title_de": "Estádio de Wembley — RockBase · 89 A Rádio Rock",
-  "snippet_de": "A etapa londrina do Live Earth, maratona de shows contra a mudança climática, começou com o Genesis e terminou com Madonna, que pediu do palco que ...",
-  "published": "2026-12-19T12:19:32+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "8da62ba9c6603769",
-  "stream": "wider",
-  "url": "https://conjur.com.br/2026-dez-19/eca-ambiental-lei-15-512-2026-o-encontro-dos-artigos-225-e-227-da-cf/",
-  "source": "conjur.com.br",
-  "title_de": "ECA Ambiental cria ponte normativa entre o presente e o futuro - Conjur",
-  "snippet_de": "... mudança climática, como a depressão e a 'ecoansiedade' [2]. De modo complementar, a Corte IDH pontuou que: 'ao exposto, soma-se a interseção de ...",
-  "published": "2026-12-19T11:03:02+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "06f4254f59165b1f",
-  "stream": "wider",
-  "url": "https://www.estadao.com.br/cultura/alice-ferraz/os-ultimos-meses-devem-acabar-com-qualquer-duvida-sobre-mudanca-climatica/",
-  "source": "estadao.com.br",
-  "title_de": "'Os últimos meses devem acabar com qualquer dúvida' sobre mudança climática - Estadão",
-  "snippet_de": "Como mostrar para as pessoas que preservar o meio ambiente não é filantropia? Se já tínhamos consciência de que estamos vivendo uma mudança climática, ...",
-  "published": "2026-12-19T09:10:33+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "239576e3e0aa1ab3",
-  "stream": "wider",
-  "url": "https://www.estadao.com.br/em-alta/cultura/alice-ferraz/os-ultimos-meses-devem-acabar-com-qualquer-duvida-sobre-mudanca-climatica/",
-  "source": "estadao.com.br",
-  "title_de": "'Os últimos meses devem acabar com qualquer dúvida' sobre mudança climática - Estadão",
-  "snippet_de": "'Os últimos meses devem acabar com qualquer dúvida' sobre mudança climática. Alice Ferraz. CulturaAlice Ferraz. Conteúdo Patrocinado. Editorias ...",
-  "published": "2026-12-19T09:05:40+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bb9a900444a3df23",
-  "stream": "wider",
-  "url": "https://www.meteored.com.br/noticias/ciencia/perderam-95-de-seu-gelo-e-desaparecerao-em-2030-a-corrida-para-mapear-as-ultimas-geleiras-da-oceania.html",
-  "source": "meteored.com.br",
-  "title_de": "Perderam 95% de seu gelo e desaparecerão em 2030: a corrida para mapear as últimas ...",
-  "snippet_de": "Antes da invenção dos satélites artificiais, monitorar glaciares suficientes para medir a mudança climática global teria sido impossível. Para ...",
-  "published": "2026-12-19T08:42:03+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b8522239d4697a61",
-  "stream": "wider",
-  "url": "https://www.folhape.com.br/noticias/agu-processa-meta-e-tiktok-por-lucros-com-anuncios-de-bets/530725/",
-  "source": "folhape.com.br",
-  "title_de": "AGU processa Meta e TikTok por lucros com anúncios de bets - Folha PE",
-  "snippet_de": "Produtora de energia elétrica da Alemanha enfrenta ação judicial de peruanos por mudança climática. A ação argumenta que as empresas não poderiam ...",
-  "published": "2026-12-19T04:56:35+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "36f05e9d39b057c9",
-  "stream": "wider",
-  "url": "https://www.ecodebate.com.br/2026/12/19/gases-efeito-estufa-ameacam-saude-revisao-cientifica-epa/",
-  "source": "ecodebate.com.br",
-  "title_de": "Gases de efeito estufa ameaçam a saúde, reforça estudo - EcoDebate",
-  "snippet_de": "A mudança climática piora a qualidade do ar regional com mais queimadas, solos mais secos e emissões naturais das plantas aceleradas pelo calor.",
-  "published": "2026-12-19T03:10:53+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "d6c20c59b4201679",
-  "stream": "wider",
-  "url": "https://aventurasnahistoria.com.br/noticias/historia-hoje/galaxia-fantasma-com-estrelas-gigantes-revela-segredos-do-universo-primitivo.phtml",
-  "source": "aventurasnahistoria.com.br",
-  "title_de": "Galáxia fantasma com estrelas gigantes revela segredos do Universo primitivo",
-  "snippet_de": "Arábia Verde? Como uma mudança climática alterou a história da humanidade · Facebook ...",
-  "published": "2026-12-19T01:09:16+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e5027c04abaa47fc",
-  "stream": "wider",
-  "url": "https://pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90215",
-  "source": "pjf.mg.gov.br",
-  "title_de": "Segunda edição do Feirão Compra Assistida garante novo lar para famílias de Juiz de Fora",
-  "snippet_de": "NOTÍCIAS: SEDUPP. JUIZ DE FORA - 18/12/2026 - 14:48. 13. Ação contra a Mudança Climática 10. Redução das Desigualdades. Segunda edição do Feirão ...",
-  "published": "2026-12-18T23:28:56+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "97cdeb00c8a2087c",
-  "stream": "wider",
-  "url": "https://pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90218",
-  "source": "pjf.mg.gov.br",
-  "title_de": "Prefeitura de Juiz de Fora realiza 309 demolições de imóveis em situação de risco",
-  "snippet_de": "NOTÍCIAS: DEFESA CIVIL. JUIZ DE FORA - 18/12/2026 - 15:42. 13. Ação contra a Mudança Climática. Prefeitura de Juiz de Fora realiza 309 demolições de ...",
-  "published": "2026-12-18T23:28:52+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5928ab4c3ab9740a",
-  "stream": "wider",
-  "url": "https://pjf.mg.gov.br/noticias/view.php?modo=link2&idnoticia2=90216",
-  "source": "pjf.mg.gov.br",
-  "title_de": "Mudanças climáticas, educação socioambiental e bacia do córrego Humaitá são temas de ...",
-  "snippet_de": "Ação contra a Mudança Climática. Mudanças climáticas, educação socioambiental e bacia do córrego Humaitá são temas de oficina no Bairro Industrial.",
-  "published": "2026-12-18T23:28:49+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Mudança Climática\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "7ec0a7479dd7cb7e",
-  "stream": "wider",
-  "url": "https://capricho.abril.com.br/comportamento/muse-e-seguro-veja-o-que-voce-precisa-saber-antes-de-usar-a-nova-ia-da-meta/",
-  "source": "capricho.abril.com.br",
-  "title_de": "Muse é seguro? Veja o que você precisa saber antes de usar a nova IA da Meta - Capricho",
-  "snippet_de": "... segurança envolvendo a inteligência artificial nos Estados Unidos. Na última quarta-feira, 16 de dezembro, a Meta foi denunciada à Secretaria ...",
-  "published": "2026-12-19T22:02:45+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bdacf53591eb2c5a",
-  "stream": "wider",
-  "url": "https://conjur.com.br/2026-dez-19/seguranca-juridica-para-uso-da-ia-no-pais-exige-marco-legal-diz-cueva/",
-  "source": "conjur.com.br",
-  "title_de": "Expansão da inteligência artificial exige marco legal no Brasil, diz Cueva - Conjur",
-  "snippet_de": "A segurança jurídica para o uso de inteligência artificial no país só poderá ser garantida com a aprovação de um marco legal que estabeleça ...",
-  "published": "2026-12-19T21:22:47+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e4869ec07a57475c",
-  "stream": "wider",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/anthropic-restringe-uso-do-claude-em-pesquisas-de-ia-para-evitar-riscos-a-seguranca-global/",
-  "source": "timesbrasil.com.br",
-  "title_de": "Anthropic restringe uso do Claude em pesquisas de IA para evitar riscos à segurança global",
-  "snippet_de": "... inteligência artificial (IA). A. ... A medida busca impedir que a tecnologia seja utilizada para acelerar, sem mecanismos adequados de segurança, a ...",
-  "published": "2026-12-19T21:14:32+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "62e28c35992090c4",
-  "stream": "wider",
-  "url": "https://www.folhape.com.br/noticias/eua-estudam-adotar-ia-no-controle-do-trafego-aereo-segundo-nyt/530782/",
-  "source": "folhape.com.br",
-  "title_de": "EUA estuda adotar IA no controle do tráfego aéreo, segundo NYT - Folha PE",
-  "snippet_de": "... inteligência artificial (IA) para que ela assuma algumas das tarefas ... segurança\", afirmaram parlamentares democratas em um comunicado ...",
-  "published": "2026-12-19T20:35:15+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c5ef293b0a8346b4",
-  "stream": "wider",
-  "url": "https://www.bol.uol.com.br/noticias/2026/12/19/eua-estudam-adotar-ia-no-controle-do-trafego-aereo-segundo-nyt.htm",
-  "source": "bol.uol.com.br",
-  "title_de": "EUA estudam adotar inteligência artificial no controle do tráfego aéreo - BOL - UOL",
-  "snippet_de": "... inteligência artificial para que ela assuma algumas das tarefas ... segurança\", afirmaram parlamentares democratas em um comunicado ...",
-  "published": "2026-12-19T20:29:59+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "597d1cc8f2cb8921",
-  "stream": "wider",
-  "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/19/engenheiro-google-deepmind-sai-desconfianca-seguranca-ia",
-  "source": "tvsimbrasil.com.br",
-  "title_de": "Engenheiro do Google DeepMind sai por desconfiança na segurança da IA - TV Sim Brasil",
-  "snippet_de": "... segurança e interpretabilidade da inteligência artificial, a capacidade de entender o que os modelos fazem \"por dentro\". A saída de Nanda é a mais ...",
-  "published": "2026-12-19T19:38:45+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a1dfe7ac2f55cbf9",
-  "stream": "wider",
-  "url": "https://exame.com/mundo/eua-estudam-transferir-a-inteligencia-artificial-funcoes-de-controladores-de-trafego-aereo/",
-  "source": "exame.com",
-  "title_de": "EUA estudam transferir à inteligência artificial funções de controladores de tráfego aéreo",
-  "snippet_de": "... segurança das operações aéreas. O que a FAA dos EUA está estudando sobre o uso de inteligência artificial? A Administração Federal de Aviação dos ...",
-  "published": "2026-12-19T19:23:02+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "171bbade49a5a52f",
-  "stream": "wider",
-  "url": "https://sentidohorario.com.br/lula-defende-ia-em-portugues-e-governo-assina-protocolo-para-modelo-nacional-com-abin/",
-  "source": "sentidohorario.com.br",
-  "title_de": "Lula defende IA em português e governo assina protocolo para modelo nacional com Abin",
-  "snippet_de": "Lula defendeu que a inteligência artificial fale em português e citou ... inteligência artificial, segurança cibernética e comunicações. Não ...",
-  "published": "2026-12-19T18:38:56+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "54ece9c214ca283f",
-  "stream": "wider",
-  "url": "https://www.cartacapital.com.br/mundo/eua-estudam-usar-inteligencia-artificial-no-controle-do-trafego-aereo/",
-  "source": "cartacapital.com.br",
-  "title_de": "EUA estudam usar inteligência artificial no controle do tráfego aéreo - Carta Capital",
-  "snippet_de": "O uso da tecnologia, porém, provocou questionamentos sobre sua confiabilidade e os possíveis riscos à segurança. Em comunicado divulgado pela ...",
-  "published": "2026-12-19T18:38:19+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2c1958113a3272f5",
-  "stream": "wider",
-  "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/19/eua-estudam-adotar-ia-no-controle-do-trafego-aereo-segundo-nyt.htm",
-  "source": "noticias.uol.com.br",
-  "title_de": "EUA estudam adotar inteligência artificial no controle do tráfego aéreo - UOL Notícias",
-  "snippet_de": "Essa tecnologia provocou preocupações relacionadas à segurança. \"O uso da inteligência artificial no SMART levantou, com razão, sérias dúvidas sobre ...",
-  "published": "2026-12-19T18:14:38+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "caac737b8080e7ee",
-  "stream": "wider",
-  "url": "https://www.estadao.com.br/economia/negocios/ia-investiga-crimes-engenheiros-investimentos/",
-  "source": "estadao.com.br",
-  "title_de": "Por trás da IA que investiga crimes estão 70 engenheiros e uma aposta de US$ 40 milhões",
-  "snippet_de": "O poder da inteligência artificial (IA) generativa não se limita ao ... segurança baseada em IA com ambição de expansão nacional e global. A ...",
-  "published": "2026-12-19T17:40:03+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3b26c0fccaac2227",
-  "stream": "wider",
-  "url": "https://www.tribunadosertao.com.br/geral/2026/12/19/1049119-preocupado-com-a-ia-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes",
-  "source": "tribunadosertao.com.br",
-  "title_de": "Preocupado com a IA, engenheiro do Google deixa cargo em menos de um mês",
-  "snippet_de": "Neel Nanda, do Google DeepMind, se junta a outros profissionais que deixaram a empresa por questões de segurança. ... INTELIGÊNCIA ARTIFICIAL · Neel ...",
-  "published": "2026-12-19T16:56:36+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b8605bb6a22c3a9c",
-  "stream": "wider",
-  "url": "https://www.bbc.com/portuguese/articles/cqj9m9714j9mo",
-  "source": "bbc.com",
-  "title_de": "O que é a singularidade da IA e quando saberemos que as máquinas superarão os humanos?",
-  "snippet_de": "Pelo menos é o que afirma a maioria dos especialistas em inteligência artificial (IA) do mundo. ... Segurança da IA), com sede em San Francisco ...",
-  "published": "2026-12-19T16:55:32+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "ec2b2a0c8fc14606",
-  "stream": "wider",
-  "url": "https://www.oreporter.com/tecnologia/pesquisador-deixa-google-e-alerta-sobre-riscos-da-ia",
-  "source": "oreporter.com",
-  "title_de": "Pesquisador deixa Google e alerta para risco de desastre provocado pela inteligência artificial",
-  "snippet_de": "“Precisamos urgentemente desacelerar o desenvolvimento da inteligência artificial e acelerar o trabalho de segurança”, escreveu Nanda ao anunciar sua ...",
-  "published": "2026-12-19T16:03:12+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "65838e50173ea1d8",
-  "stream": "wider",
-  "url": "https://olhardigital.com.br/2026/12/19/inteligencia-artificial/pesquisador-do-google-deixa-empresa-e-alerta-para-risco-de-um-chernobyl-da-ia/",
-  "source": "olhardigital.com.br",
-  "title_de": "Pesquisador do Google deixa empresa e alerta para risco de um “Chernobyl da IA”",
-  "snippet_de": "... segurança e fiscalização. ... Inteligência artificial. Tudo sobre Inteligência Artificial. ver mais. A ...",
-  "published": "2026-12-19T15:47:30+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "285db53c84158fe3",
-  "stream": "wider",
-  "url": "https://www.otempo.com.br/mundo/2026/12/19/eua-planejam-usar-ia-para-controlar-o-trafego-aereo-mas-questoes-de-seguranca-ainda-sao-entraves",
-  "source": "otempo.com.br",
-  "title_de": "EUA estudam usar IA no controle do tráfego aéreo - O Tempo",
-  "snippet_de": "A FAA avalia usar inteligência artificial em tarefas do controle aéreo, mas dúvidas sobre confiabilidade e segurança ainda preocupam.",
-  "published": "2026-12-19T15:41:41+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "346b2135b65c1d2b",
-  "stream": "wider",
-  "url": "https://veja.abril.com.br/mundo/estados-unidos-estudam-adotar-inteligencia-artificial-no-controle-do-trafego-aereo/",
-  "source": "veja.abril.com.br",
-  "title_de": "Estados Unidos estudam adotar inteligência artificial no controle do tráfego aéreo | VEJA",
-  "snippet_de": "... inteligência artificial (IA) para que ela assuma algumas das tarefas ... segurança”, afirmaram parlamentares democratas em um comunicado ...",
-  "published": "2026-12-19T15:28:19+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "619f2059d02cc3b3",
-  "stream": "wider",
-  "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
-  "source": "cnnbrasil.com.br",
-  "title_de": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
-  "snippet_de": "Na visão do funcionário, a área não está no caminho certo para resolver questões de segurança ou relativas à interpretabilidade da tecnologia.",
-  "published": "2026-12-19T15:00:54+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "68e36af5a92964a7",
-  "stream": "wider",
-  "url": "https://inforchannel.com.br/2026/12/19/hexa-security-aponta-movimentos-que-devem-orientar-o-cenario-da-ciberseguranca-em-2027/",
-  "source": "inforchannel.com.br",
-  "title_de": "Hexa Security aponta movimentos que devem orientar o cenário da Cibersegurança em 2027",
-  "snippet_de": "Hexa Security aponta movimentos que devem orientar o cenário da Cibersegurança em 2027. De agentes autônomos de Inteligência Artificial ... segurança, ...",
-  "published": "2026-12-19T14:52:59+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f727b7eba9ce4533",
-  "stream": "wider",
-  "url": "https://jornalggn.com.br/noticia/chernobyl-com-ia-cientista-do-google-renuncia-com-alerta-sobre-perda-de-controle-da-inteligencia-artificial/",
-  "source": "jornalggn.com.br",
-  "title_de": "Cientista do Google renuncia e alerta para \"Chernobyl com IA\" - Jornal GGN",
-  "snippet_de": "Imagem: Inteligência Artificial. Um dos ... segurança. “Estou me demitindo porque acho que toda a indústria ...",
-  "published": "2026-12-19T14:34:57+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Segurança\"(Portuguese)",
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6a04205dbae79317",
-  "stream": "wider",
-  "url": "https://oreporter.com/tecnologia/pesquisador-deixa-google-e-alerta-sobre-riscos-da-ia",
-  "source": "oreporter.com",
-  "title_de": "Pesquisador deixa Google e alerta para risco de desastre provocado pela inteligência artificial",
-  "snippet_de": "Pesquisador deixa Google e alerta para risco de desastre provocado pela inteligência artificial. Neel Nanda, que liderava equipe de segurança do ...",
-  "published": "2026-12-19T22:03:13+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9dfc1f377ee4349d",
-  "stream": "wider",
-  "url": "https://www.ativovirtual.com.br/avnews/artigos/faa-denuncia-aponta-risco-de-ia-no-controle-aereo",
-  "source": "ativovirtual.com.br",
-  "title_de": "FAA: denúncia aponta risco de IA no controle aéreo - AVNews",
-  "snippet_de": "... inteligência artificial ao ambiente operacional aumentou a confusão e o ... risco do setor do que o ganho de produtividade prometido. Pontos ...",
-  "published": "2026-12-19T20:50:01+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "319baa7f9309bd0d",
-  "stream": "wider",
-  "url": "https://www.reportermt.com.br/noticias/a-inteligencia-artificial-nao-pode-ser-uma-barreira-ao-atendimento",
-  "source": "reportermt.com.br",
-  "title_de": "A inteligência artificial não pode ser uma barreira ao atendimento - ReporterMT",
-  "snippet_de": "A inteligência artificial não pode ser ... Gisela descarta risco de não pagamento da RGA e diz que Pivetta corta gastos para honrar compromissos.",
-  "published": "2026-12-19T20:31:02+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "1b8815f8131ca7b1",
-  "stream": "wider",
-  "url": "https://tribunadoplanalto.com.br/nova-regra-limita-uso-da-inteligencia-artificial-e-protege-estudantes-de-punicoes/",
-  "source": "tribunadoplanalto.com.br",
-  "title_de": "Nova regra limita uso da inteligência artificial e protege estudantes de punições",
-  "snippet_de": "A resolução classifica as aplicações de inteligência artificial em quatro níveis de risco, conforme seus possíveis impactos sobre os estudantes.",
-  "published": "2026-12-19T18:27:20+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "4f521e3d56dcb3c2",
-  "stream": "wider",
-  "url": "https://agrorevenda.com.br/destaques/esalq-log-e-ccas-lancam-experimento-da-fila-inteligente-de-caminhoes/",
-  "source": "agrorevenda.com.br",
-  "title_de": "Esalq-Log e CCAS lançam 'fila inteligente de caminhões' - AgroRevenda",
-  "snippet_de": "Experimento computacional apresentado por pesquisadores combina sensores, inteligência artificial e otimização para priorizar cargas com maior risco",
-  "published": "2026-12-19T17:40:57+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0dc26de2e1112057",
-  "stream": "wider",
-  "url": "https://www.band.com.br/politica/lei-da-ia-especialista-critica-pressa-para-votar-novo-texto-na-camara",
-  "source": "band.com.br",
-  "title_de": "Lei da IA: especialista critica pressa para votar novo texto na Câmara - Band",
-  "snippet_de": "... inteligência artificial. Continua depois da publicidade. Classificação por níveis de risco. A proposta em debate adota uma regulação baseada em ...",
-  "published": "2026-12-19T16:43:17+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "0715d52267010d3a",
-  "stream": "wider",
-  "url": "https://www.correiodamanha.com.br/nacional/distrito-federal/2026/12/344887-brasilia-recebeu-debate-sobre-inteligencia-artificial-e-soberania-nacional.html",
-  "source": "correiodamanha.com.br",
-  "title_de": "Brasília recebeu debate sobre inteligência artificial e soberania nacional",
-  "snippet_de": "Brasília recebeu debate sobre inteligência artificial ... A categoria de alto risco reúne 18 hipóteses, como diagnóstico médico e moderação de conteúdo.",
-  "published": "2026-12-19T13:59:43+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "f258d9a23e5100b2",
-  "stream": "wider",
-  "url": "https://www.estadao.com.br/internacional/segundo-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes-por-preocupacoes-com-a-ia-npr/",
-  "source": "estadao.com.br",
-  "title_de": "Segundo engenheiro do Google deixa cargo em menos de um mês por preocupações com a IA",
-  "snippet_de": "Da promessa de curar o câncer ao risco de extermínio, a inteligência artificial é o desafio do século. Crédito: Edição: Jefferson Perleberg.",
-  "published": "2026-12-19T13:58:04+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3decddb53693ae4d",
-  "stream": "wider",
-  "url": "https://debatejuridico.com.br/novo-marco-legal-da-ia-amplia-obrigacoes-endurece-multas-e-gera-alerta-sobre-direitos-autorais/",
-  "source": "debatejuridico.com.br",
-  "title_de": "Novo marco legal da IA amplia obrigações, endurece multas e gera alerta sobre direitos autorais",
-  "snippet_de": "... risco e a redução dos prazos de adequação. Com seis capítulos e 85 ... inteligência artificial aos seus produtos, serviços e processos internos.",
-  "published": "2026-12-19T12:50:29+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "5d9d82838f001116",
-  "stream": "wider",
-  "url": "https://www.bra1.com.br/tecnologia/id-752989/por_que_as_empresas_erram_ao_escolher_ferramentas_de_inteligencia_artificial",
-  "source": "bra1.com.br",
-  "title_de": "Por que as empresas erram ao escolher ferramentas de inteligência artificial - BRA 1",
-  "snippet_de": "A inteligência artificial deixou de ser uma promessa distante para se ... risco do chamado Shadow IT, prática em que colaboradores recorrem a ...",
-  "published": "2026-12-19T08:19:03+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2ca57b82bc81c74f",
-  "stream": "wider",
-  "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-estabelece-novas-regras-para-desenvolvimento-e-uso-de-solucoes-digitais",
-  "source": "portal.tcu.gov.br",
-  "title_de": "TCU estabelece novas regras para desenvolvimento e uso de soluções digitais – Notícias",
-  "snippet_de": "... desenvolvam soluções tecnológicas, com controles de acordo com o nível de risco e regras específicas para o uso de inteligência artificial.",
-  "published": "2026-12-19T02:49:22+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b301c62d7625c717",
-  "stream": "wider",
-  "url": "https://timesbrasil.com.br/empresas-e-negocios/tecnologia-e-inovacao/microsoft-acelera-a-preparacao-para-criptografia-pos-quantica-para-2027-apos-alerta-da-nsa/",
-  "source": "timesbrasil.com.br",
-  "title_de": "Microsoft acelera a preparação para criptografia pós-quântica - Times Brasil | CNBC",
-  "snippet_de": "... inteligência artificial coloca em risco os fundamentos da segurança online. “À medida que avançamos nas fronteiras da IA, devemos avançar na ...",
-  "published": "2026-12-18T22:54:04+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "65e6d97de2a6bc27",
-  "stream": "wider",
-  "url": "https://mundoba.com.br/politica/governo-detalha-tributacao-para-big-techs-e-regras-de-inteligencia-artificial/",
-  "source": "mundoba.com.br",
-  "title_de": "Governo detalha tributação para big techs e regras de Inteligência Artificial - MundoBA",
-  "snippet_de": "... Inteligência Artificial (IA). ... Questionado sobre possível interferência política nos veículos beneficiados, Brant negou qualquer risco à liberdade de ...",
-  "published": "2026-12-18T22:41:04+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and \"Inteligência Artificial\" and \"Risco\" (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e1be86264965c9b9",
-  "stream": "wider",
-  "url": "https://www.blogdorobertoararipina.com.br/japao-diz-que-vai-se-preparar-para-conflito-prolongado-china-e-coreia-do-norte-protestam/",
-  "source": "blogdorobertoararipina.com.br",
-  "title_de": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
-  "snippet_de": "Mantém a doutrina nuclear japonesa de proibição de armas atômicas e o cumprimento do Tratado de Não Proliferação de Armas Nucleares (TNP);. Busca ...",
-  "published": "2026-12-19T19:29:10+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "9c53389cfbe857c7",
-  "stream": "wider",
-  "url": "https://bh24horas.com.br/noticias/internacional/trump-preve-novo-encontro-com-kim-jong-un-em-algum-momento-de-2027/",
-  "source": "bh24horas.com.br",
-  "title_de": "Trump prevê novo encontro com Kim Jong-un em algum momento de 2027 - BH 24 Horas",
-  "snippet_de": "Washington exigia que Pyongyang abandonasse seu programa de armas nucleares, condição que não foi aceita pelo governo norte-coreano. Sem um ...",
-  "published": "2026-12-19T19:06:40+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c98efc08809f6ce7",
-  "stream": "wider",
-  "url": "https://vanguardadonorte.com.br/esporte/cbf-anuncia-que-brasileirao-2027-tera-var-nos-escanteios-e-pausa-maior-para-hidratacao/",
-  "source": "vanguardadonorte.com.br",
-  "title_de": "CBF anuncia que Brasileirão 2027 terá VAR nos escanteios e pausa maior para hidratação",
-  "snippet_de": "Putin ordena exercícios com armas nucleares táticas para dissuadir Ocidente. 6 de maio de 2024. Tesouro Nacional e BB lançam ação para educação ...",
-  "published": "2026-12-19T18:23:03+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "6f2e50835a15db55",
-  "stream": "wider",
-  "url": "https://www.itatiaia.com.br/mundo/trump-diz-que-vai-se-reunir-com-kim-jong-un-em-2027/",
-  "source": "itatiaia.com.br",
-  "title_de": "Trump diz que vai se reunir com Kim Jong-un em 2027 | Rádio Itatiaia",
-  "snippet_de": "... armas nucleares. Desde que voltou à Casa Branca, Trump passou a se referir repetidamente à Coreia do Norte como uma potência nuclear ...",
-  "published": "2026-12-19T18:00:42+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3d7748673e33199f",
-  "stream": "wider",
-  "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/19/ira-e-plano-para-gaza-dominam-agenda-de-trump-com-novo-premie-de-israel.ghtm",
-  "source": "noticias.uol.com.br",
-  "title_de": "Irã e plano para Gaza devem pautar reunião de Trump com novo premiê de Israel",
-  "snippet_de": "Eisenkot quer impedir que o Irã tenha capacidade de produzir armas nucleares e eliminar seu estoque de urânio altamente enriquecido. Autoridades ...",
-  "published": "2026-12-19T17:56:39+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "bd9102f21fc15889",
-  "stream": "wider",
-  "url": "https://portalcorreio.com.br/o-japao-esta-se-preparando-para-uma-guerra-entenda-mudancas-na-estrutura-militar/",
-  "source": "portalcorreio.com.br",
-  "title_de": "O Japão está se preparando para uma guerra? Entenda mudanças na estrutura militar",
-  "snippet_de": "... armas nucleares em seu território. Em entrevista ao Conexão Record News, Kleber Galeriani, professor de Direito e Relações Internacionais da ...",
-  "published": "2026-12-19T15:39:57+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "c8ef8c3debe7af31",
-  "stream": "wider",
-  "url": "https://www.infomoney.com.br/mundo/coreia-do-norte-abre-reuniao-do-partido-e-deve-discutir-reforco-nuclear/",
-  "source": "infomoney.com.br",
-  "title_de": "Coreia do Norte abre reunião do partido e deve discutir reforço nuclear - InfoMoney",
-  "snippet_de": "... ano, de acordo com a agência. Se inscreva agora! Tópicos relacionados. Mundo · Armas nucleares · Belarus · Coreia do Norte · Kim Jong Un · ONU. Autor ...",
-  "published": "2026-12-19T12:15:22+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b417a043ff2518ed",
-  "stream": "wider",
-  "url": "https://www.terra.com.br/noticias/mundo/trump-diz-que-reuniao-com-lider-norte-coreano-sera-marcada-para-o-ano-que-vem,0b3cc00b3e610d5f9d724b25e0402d95ed4f2mrt.html",
-  "source": "terra.com.br",
-  "title_de": "Trump diz que reunião com líder norte-coreano será marcada para o ano que vem - Terra",
-  "snippet_de": "Os esforços diplomáticos fracassaram devido às exigências dos EUA de que ‌a Coreia do Norte ⁠desistisse de ⁠suas armas nucleares. Trump tem ...",
-  "published": "2026-12-19T11:14:41+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "97eeb52c13e80589",
-  "stream": "wider",
-  "url": "https://www.blogdorobertoararipina.com.br/trump-diz-que-vai-se-reunir-com-o-ditador-kim-jong-un-da-coreia-do-norte-em-2027/",
-  "source": "blogdorobertoararipina.com.br",
-  "title_de": "Trump diz que vai se reunir com o ditador Kim Jong-un, da Coreia do Norte, em 2027",
-  "snippet_de": "... armas nucleares. Desde que voltou à Casa Branca, Trump passou a se ... Em agosto, o presidente americano afirmou que o regime norte-coreano possuía 57 ...",
-  "published": "2026-12-19T10:45:01+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "3588ea146fe5dd52",
-  "stream": "wider",
-  "url": "https://www.tribunadosertao.com.br/geral/2026/12/18/1049054-especialistas-da-otan-estao-ajudando-a-planejar-ataques-ucranianos-contra-a-russia-afirma-chefe-militar-russo",
-  "source": "tribunadosertao.com.br",
-  "title_de": "Especialistas da OTAN estão ajudando a planejar ataques ucranianos contra a Rússia ...",
-  "snippet_de": "Países que aderiram à OTAN desde 1997 estão removendo barreiras ao posicionamento de armas nucleares, deixando, assim, de cumprir seus compromissos ...",
-  "published": "2026-12-19T08:46:32+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "72adff600d8fb741",
-  "stream": "wider",
-  "url": "https://spacetoday.com.br/proibicao-armas-lua-onu-paros-tratado-espaco/",
-  "source": "spacetoday.com.br",
-  "title_de": "É hora de proibir armas na Lua: proposta na ONU aposta no Tratado de 1967 como ...",
-  "snippet_de": "O texto proíbe expressamente colocar em órbita da Terra, instalar em corpos celestes ou estacionar no espaço exterior armas nucleares ou quaisquer ...",
-  "published": "2026-12-19T04:59:11+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "b8824836f2a6d862",
-  "stream": "wider",
-  "url": "https://bh24horas.com.br/noticias/internacional/japao-amplia-preparacao-militar-e-adapta-sociedade-para-possiveis-conflitos-prolongados/",
-  "source": "bh24horas.com.br",
-  "title_de": "Japão amplia preparação militar e adapta sociedade para possíveis conflitos prolongados",
-  "snippet_de": "Embora o Japão reafirme seus compromissos relacionados às armas nucleares, a modernização militar provocou críticas de países vizinhos, especialmente ...",
-  "published": "2026-12-19T00:36:40+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "a4bc2b8413bbd7bb",
-  "stream": "wider",
-  "url": "https://br.investing.com/news/world-news/trump-diz-que-reuniao-com-lider-nortecoreano-sera-marcada-para-o-ano-que-vem-2157989",
-  "source": "br.investing.com",
-  "title_de": "Trump diz que reunião com líder norte-coreano será marcada para o ano que vem - Investing.com",
-  "snippet_de": "Os esforços diplomáticos fracassaram devido às exigências dos EUA de que a Coreia do Norte desistisse de suas armas nucleares. Trump tem ...",
-  "published": "2026-12-19T00:04:58+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "2d67aae0b4ca6d6a",
-  "stream": "wider",
-  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/franca-derruba-dever-conjugal-de-fazer-sexo-no-casamento.ghtm",
-  "source": "bol.uol.com.br",
-  "title_de": "Casados não são obrigados a fazer sexo, determina lei na França - BOL",
-  "snippet_de": "Lei francesa elimina o dever conjugal de manter relações sexuais e muda trecho lido em cerimônias de casamento. Entenda.",
-  "published": "2026-12-18T17:30:45+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
-  ],
-  "headline_en": null,
-  "summary_en": null,
-  "tag": null,
-  "score": null,
-  "notified": false
- },
- {
-  "id": "e2b63e3b53b709d5",
-  "stream": "wider",
-  "url": "https://www.bol.uol.com.br/noticias/2026/12/18/erika-hilton-diz-que-quer-disputar-a-prefeitura-de-sp-mas-decisao-e-do-pt.ghtm",
-  "source": "bol.uol.com.br",
-  "title_de": "Erika Hilton diz que quer disputar a Prefeitura de SP, mas decisão é do PT - BOL",
-  "snippet_de": "Um dia após anunciar que trocará o PSOL pelo PT, a deputada federal Erika Hilton afirmou que mantém o plano de se candidatar à Prefeitura de São ...",
-  "published": "2026-12-18T17:25:51+00:00",
-  "first_seen": "2026-12-19T23:39:22+00:00",
-  "alerts": [
-   "Brazil and Armas Nucleares (Portuguese)"
   ],
   "headline_en": null,
   "summary_en": null,
